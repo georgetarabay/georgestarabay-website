@@ -4,254 +4,250 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Georges Tarabay · Creative Director</title>
-  <meta name="description" content="Creative director services, including content creation strategies, emotional marketing tactics, and video production, to elevate your brand.">
+  <meta name="description" content="Georges Tarabay is a creative director: emotional strategy, stunt marketing, content and video production. Engineer by training, filmmaker by obsession.">
   <meta property="og:title" content="Georges Tarabay · Creative Director">
   <meta property="og:description" content="Science nerd, technical geek and curious creative. Emotional strategy, content and video production.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.georgestarabay.com/">
-  <meta property="og:image" content="https://img1.wsimg.com/isteam/ip/65251c89-1cc6-4ef1-aec1-d33348c2cfa7/ABD_2457.jpg">
+  <meta property="og:image" content="https://img1.wsimg.com/isteam/ip/65251c89-1cc6-4ef1-aec1-d33348c2cfa7/ABD_2457.jpg/:/rs=w:1200">
+  <meta name="theme-color" content="#080C1C">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<!-- Images still load from the old GoDaddy host. Copy them into /public/assets
+     and update these paths before cancelling the GoDaddy website plan. -->
 
-<!-- Images still load from the old GoDaddy host. Before cancelling GoDaddy,
-     copy them into /assets and update these paths. -->
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="nav">
-  <a class="brand" href="#top" aria-label="Georges Tarabay, home">
-    <img src="https://img1.wsimg.com/isteam/ip/65251c89-1cc6-4ef1-aec1-d33348c2cfa7/GT-LOGO-B2.png/:/rs=h:120,cg:true,m/qt=q:95" alt="Georges Tarabay logo" height="44">
-  </a>
-  <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Open menu">
-  <label for="menu-toggle" class="menu-button" aria-hidden="true"><span></span><span></span><span></span></label>
-  <nav class="menu">
+  <a class="wordmark" href="#top">Georges Tarabay</a>
+  <input type="checkbox" id="menu-toggle" class="menu-toggle">
+  <label for="menu-toggle" class="menu-button"><span class="sr">Menu</span><i></i><i></i></label>
+  <nav class="menu" aria-label="Main">
+    <a href="#reel">Showreel</a>
+    <a href="#work">Work</a>
     <a href="#about">About</a>
-    <a href="#showreel">Showreel</a>
-    <a href="#projects">Projects</a>
-    <a href="#background">Background</a>
     <a href="#writing">Writing</a>
-    <a href="#contact" class="menu-cta">Contact</a>
+    <a href="#contact" class="menu-cta">Hire me</a>
   </nav>
 </header>
 
-<main id="top">
+<main id="main">
 
-  <section class="hero">
-    <div class="hero-image" role="img" aria-label="Portrait of Georges Tarabay"></div>
-    <div class="hero-text">
-      <p class="eyebrow">Creative Director</p>
-      <h1>A creative<br>hitman.</h1>
-      <p class="lede">I show up, do my job and vanish (after I deliver, of course).</p>
-      <div class="hero-actions">
-        <a class="btn" href="#showreel">Watch the showreel</a>
-        <a class="btn btn-ghost" href="#contact">Work with me</a>
+  <!-- HERO: the page opens inside a camera viewfinder -->
+  <section class="hero" id="top">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="vf" aria-hidden="true">
+      <span class="c tl"></span><span class="c tr"></span><span class="c bl"></span><span class="c br"></span>
+      <span class="rec"><b></b>REC</span>
+      <span class="tc" id="timecode">00:00:00:00</span>
+      <span class="focus"></span>
+      <span class="meta-l">ISO 800 · f/1.4 · 1/50</span>
+      <span class="meta-r">4K · 24p</span>
+    </div>
+    <div class="hero-copy">
+      <h1>A creative hitman.</h1>
+      <p class="lede">Engineer, filmmaker and creative director. I show up, do the job and vanish (after I deliver, of course).</p>
+      <div class="actions">
+        <a class="btn" href="#reel">Watch the showreel</a>
+        <a class="btn ghost" href="#contact">Start a project</a>
       </div>
     </div>
   </section>
 
-  <section id="about" class="section about">
-    <div class="wrap two-col">
-      <h2>What does it mean?</h2>
-      <div class="prose">
-        <p>A blend between a <strong>Science Nerd</strong>, a <strong>Technical Geek</strong> and a <strong>Curious Creative</strong>.</p>
-        <p>I specialize in <strong>"emotional strategy"</strong>: I know how to create and invoke emotions through strategy and content.</p>
-        <p><strong>In short:</strong> a creative director (or native conceptual) who pays you a visit.</p>
-        <p class="callout">
-          My latest <strong>"Content Mastery"</strong> workshop:
-          <a href="https://www.youtube.com/watch?v=yvJHe4hjSHE" target="_blank" rel="noopener">watch it here &rarr;</a>
-        </p>
-      </div>
+  <!-- WHAT I DO -->
+  <section class="band intro">
+    <div class="wrap intro-grid">
+      <p class="big">A blend of a <em>science nerd</em>, a <em>technical geek</em> and a <em>curious creative</em>. I specialize in emotional strategy: designing content that makes people feel something, then act on it.</p>
+      <ul class="pillars">
+        <li><h3>Emotional strategy</h3><p>Campaign concepts built around the feeling you want people to leave with.</p></li>
+        <li><h3>Stunt marketing</h3><p>Data-driven, out-of-the-box activations with real-world impact.</p></li>
+        <li><h3>Film &amp; content</h3><p>From script to screen: concept, direction, production and post.</p></li>
+        <li><h3>Technical production</h3><p>Live shows, studios and broadcast, specified and run end to end.</p></li>
+      </ul>
     </div>
   </section>
 
-  <section id="showreel" class="section dark">
+  <!-- SHOWREEL -->
+  <section class="band dark" id="reel">
     <div class="wrap">
-      <h2>My showreel</h2>
-      <p class="sub">A short snippet of my work (until 2024).</p>
-      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/nTPQb24dt1s" title="Georges Tarabay showreel" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+      <div class="head">
+        <h2>Showreel</h2>
+        <p>A cut of my recent work, through 2024.</p>
+      </div>
+      <div class="screen"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/nTPQb24dt1s" title="Georges Tarabay showreel" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div>
 
-      <div class="grid-3 reels">
-        <article>
+      <div class="clips">
+        <figure>
           <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Lni94xzIACk" title="It has to start interesting" loading="lazy" allowfullscreen></iframe></div>
-          <h3>It has to start interesting</h3>
-          <p>A stunt that required planning, permits and a crew of 9.</p>
-        </article>
-        <article>
+          <figcaption><h3>It has to start interesting</h3><p>A stunt that took planning, permits and a crew of nine.</p></figcaption>
+        </figure>
+        <figure>
           <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/YdoGz5W31Gk" title="160 man hours and 13,000 pictures" loading="lazy" allowfullscreen></iframe></div>
-          <h3>160 man hours, 13,000 pictures</h3>
-          <p>That was a long question, but the answer is a mere 3 minutes.</p>
-        </article>
-        <article>
+          <figcaption><h3>160 hours, 13,000 photos</h3><p>A long question with a three-minute answer.</p></figcaption>
+        </figure>
+        <figure>
           <div class="video"><video controls preload="metadata" playsinline src="https://img1.wsimg.com/blobby/go/65251c89-1cc6-4ef1-aec1-d33348c2cfa7/video/Chucks%20BBQ%20Box.mp4"></video></div>
-          <h3>Same concept, applied to humans</h3>
-          <p>It sounds crazy because it is.</p>
-        </article>
+          <figcaption><h3>Same idea, with humans</h3><p>It sounds crazy because it is.</p></figcaption>
+        </figure>
       </div>
     </div>
   </section>
 
-  <section class="section clients">
+  <!-- CLIENTS -->
+  <section class="band clients">
     <div class="wrap">
-      <h2>Some of the clients I've worked with</h2>
-      <img class="clients-img" loading="lazy" src="https://img1.wsimg.com/isteam/ip/65251c89-1cc6-4ef1-aec1-d33348c2cfa7/CLIENTS-LOGOS.png/:/rs=w:1200" alt="Logos of clients Georges Tarabay has worked with">
+      <h2 class="small">Brands I've worked with</h2>
+      <img loading="lazy" src="https://img1.wsimg.com/isteam/ip/65251c89-1cc6-4ef1-aec1-d33348c2cfa7/CLIENTS-LOGOS.png/:/rs=w:1400" alt="Client logos, including Alghanim Industries, CHERY, EXEED, IKEA, Ooredoo, Zain and others">
     </div>
   </section>
 
-  <section id="projects" class="section">
+  <!-- WORK -->
+  <section class="band" id="work">
     <div class="wrap">
-      <h2>Recent projects</h2>
+      <div class="head">
+        <h2>Selected work</h2>
+        <p>Campaigns, launches and live shows across the Gulf.</p>
+      </div>
 
-      <article class="project">
-        <div class="project-text">
-          <p class="meta">June 2022 · Alghanim Industries</p>
-          <h3>EXEED teasers</h3>
-          <p>Alghanim Industries, a multinational and one of the three largest holding companies in Kuwait, imported a new signature luxury vehicle brand: EXEED.</p>
-          <p>I was asked to tease the 3 cars in 4 videos. After a deep dive into the brand, the concept was clear: this car was the product of years of R&amp;D in Europe, hence the cocoon and the birth animations. The name EXEED, when spelled in Arabic, let us play on words that rhyme with it, so the concepts of Power, Luxury, Tech &amp; Design became embedded in the name.</p>
+      <article class="job">
+        <div class="job-media screen"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/wpnS_sRF1Gs" title="EXEED teasers" loading="lazy" allowfullscreen></iframe></div></div>
+        <div class="job-text">
+          <p class="when">June 2022, for Alghanim Industries</p>
+          <h3>EXEED: launching a luxury brand in four teasers</h3>
+          <p>Alghanim Industries, one of Kuwait's three largest holding companies, was bringing a new luxury car brand to market. I was asked to tease three cars in four videos.</p>
+          <p>The cars came out of years of European R&amp;D, so the films open on a cocoon and a birth. Spelled in Arabic, the name EXEED rhymes with the words for power, luxury, tech and design, so each teaser carried one of them inside the brand's own name.</p>
         </div>
-        <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/wpnS_sRF1Gs" title="EXEED teasers" loading="lazy" allowfullscreen></iframe></div>
       </article>
 
-      <article class="project flip">
-        <div class="project-text">
-          <p class="meta">February 2022 · Chery Alghanim</p>
-          <h3>CHERY Pro: TIGGO 8 MAX launch</h3>
-          <p>Chery Alghanim asked me to launch their new flagship car, the TIGGO 8 MAX, in a fun and unique way.</p>
-          <p>After studying the car and its strong points, I created this concept. The project presented a lot of challenges, especially since it relied mostly on candid and unpaid appearances. It was a huge risk, but one that turned out great.</p>
-          <p class="stat"><span>213</span> cars sold out in <span>47</span> days from release, credited to this campaign, a sound media plan and a follow-up UGC campaign by the client.</p>
+      <article class="job flip">
+        <div class="job-media screen"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/VqZSnQjVedg" title="CHERY TIGGO 8 MAX campaign" loading="lazy" allowfullscreen></iframe></div></div>
+        <div class="job-text">
+          <p class="when">February 2022, for Chery Alghanim</p>
+          <h3>TIGGO 8 MAX: a launch built on candid moments</h3>
+          <p>Chery wanted its new flagship launched in a fun, unexpected way. The concept leaned on candid, unpaid appearances: a big risk that paid off.</p>
+          <div class="result"><strong>213</strong><span>cars sold out in <strong>47</strong> days after release, with this campaign, a solid media plan and a follow-up UGC push.</span></div>
         </div>
-        <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/VqZSnQjVedg" title="CHERY TIGGO 8 MAX campaign" loading="lazy" allowfullscreen></iframe></div>
       </article>
 
-      <article class="project">
-        <div class="project-text">
-          <p class="meta">March – October 2021 · Expo 2020 Dubai</p>
+      <article class="job">
+        <div class="job-media screen"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/kuVxazPrEGs" title="Kuwait TV coverage of the Kuwait Pavilion opening ceremony" loading="lazy" allowfullscreen></iframe></div></div>
+        <div class="job-text">
+          <p class="when">March to October 2021, Expo 2020 Dubai</p>
           <h3>Kuwait Pavilion opening ceremony</h3>
-          <p>I was part of the core team that conceptualized and executed the opening ceremony for Kuwait's Pavilion at Expo 2020.</p>
-          <p>As Technical &amp; Creative Producer, with a team of almost 80 people who flew to Dubai from Kuwait, I helped conceive the show's idea, plot the execution and manage the technical side: sound, lighting, logistics and video documentation.</p>
-          <p>I created the show's specification sheets, technical riders, logistical procedures and contingency plans, and produced the video content for the show's screens. Coverage by Kuwait TV:</p>
+          <p>Technical and creative producer in the core team that conceived and delivered the opening ceremony, with almost 80 people flown in from Kuwait.</p>
+          <p>I shaped the show concept and ran the technical side: sound, lighting, logistics and documentation. I wrote the spec sheets, riders, procedures and contingency plans, and produced the content for the show's screens. The video is Kuwait TV's coverage.</p>
         </div>
-        <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/kuVxazPrEGs" title="Kuwait TV coverage of the Kuwait Pavilion opening ceremony" loading="lazy" allowfullscreen></iframe></div>
       </article>
 
-      <article class="project flip">
-        <div class="project-text">
-          <p class="meta">December 2020 – October 2021</p>
-          <h3>Jaber Al-Ahmed Cultural Center (JACC)</h3>
-          <p>In December 2020 I ran a marketing and social media audit of JACC that led to several positive changes in their online presence and marketing.</p>
-          <p>From March to October 2021 I handled all of JACC's technical operations (A&amp;V, sound, stage mechanics, broadcast and production). I catalogued, indexed and reported assets, procedures and specifications, then built a shadow team of JACC employees and led their training in all of these areas.</p>
+      <article class="job flip">
+        <div class="job-media screen"><img loading="lazy" src="https://img1.wsimg.com/isteam/ip/65251c89-1cc6-4ef1-aec1-d33348c2cfa7/JACC.jpeg/:/rs=w:1000" alt="Jaber Al-Ahmed Cultural Centre"></div>
+        <div class="job-text">
+          <p class="when">December 2020 to October 2021</p>
+          <h3>Jaber Al-Ahmed Cultural Centre</h3>
+          <p>A marketing and social media audit that reshaped the centre's online presence.</p>
+          <p>Then seven months running all technical operations: audio-visual, sound, stage mechanics, broadcast and production. I documented every asset and procedure, built a shadow team of staff and trained them to take over.</p>
         </div>
-        <img class="project-img" loading="lazy" src="https://img1.wsimg.com/isteam/ip/65251c89-1cc6-4ef1-aec1-d33348c2cfa7/JACC.jpeg/:/rs=w:900" alt="Jaber Al-Ahmed Cultural Center">
       </article>
     </div>
   </section>
 
-  <section id="background" class="section dark">
+  <!-- ABOUT -->
+  <section class="band dark" id="about">
     <div class="wrap">
-      <h2>Background</h2>
-      <div class="grid-3">
-        <div class="card">
-          <h3>Civil engineering</h3>
-          <p>Master's degree, USJ-ESIB, Lebanon</p>
-        </div>
-        <div class="card">
-          <h3>American Film Showcase</h3>
-          <p>With Hollywood professionals:</p>
-          <ul>
-            <li>Script Writing (scholarship, 2016, Kuwait)</li>
-            <li>Documentary Production (scholarship, 2017, Kuwait)</li>
-            <li>Sitcom Writing (full-board scholarship, 2019, Abu Dhabi)</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>Technical trainings</h3>
-          <p>With gear brands across the globe (AABWorld, Sigma, Blackmagic and more).</p>
-        </div>
+      <div class="head">
+        <h2>Engineer first</h2>
+        <p>If you're building something, who better to help than an engineer?</p>
       </div>
 
-      <h2 class="mt">Skills</h2>
-      <dl class="skills">
-        <div><dt>Film</dt><dd>Concept, creative and script writing, pre-production, directing, production and post-production (mostly documentaries, awareness campaigns and ads).</dd></div>
-        <div><dt>Content</dt><dd>Concepts built for marketing metrics, shooting and post-production.</dd></div>
-        <div><dt>Trainer</dt><dd>Corporate and private workshops on film, content, technical skills, sales and brand ambassadorship.</dd></div>
-        <div><dt>Marketing consultancy</dt><dd>Quantitative stunt marketing and out-of-the-box approaches generated from data.</dd></div>
-        <div><dt>Voice-over artist</dt><dd>Documentaries, IVRs and short spots for brands like IKEA, Ooredoo, Zain, AABWorld, Dar Al Shifa Hospital, Jazeera Airways and MBC.</dd></div>
-        <div><dt>Language freak</dt><dd>Fluent in Arabic, French, English, Spanish, Russian and Mandarin. I also know the difference between "you're" and "your", so if that doesn't grab your attention, I don't know what will.</dd></div>
-      </dl>
-    </div>
-  </section>
+      <div class="about-grid">
+        <div class="creds">
+          <div><h3>Master's in civil engineering</h3><p>USJ-ESIB, Lebanon</p></div>
+          <div><h3>American Film Showcase</h3><p>Scholarships with Hollywood professionals: script writing (2016, Kuwait), documentary production (2017, Kuwait) and sitcom writing (2019, Abu Dhabi).</p></div>
+          <div><h3>Technical training</h3><p>With gear brands worldwide, including AABWorld, Sigma and Blackmagic.</p></div>
+          <div class="langs">
+            <h3>Six languages</h3>
+            <p class="chips"><span>Arabic</span><span>French</span><span>English</span><span>Spanish</span><span>Russian</span><span>Mandarin</span></p>
+            <p class="aside">I also know the difference between "you're" and "your".</p>
+          </div>
+        </div>
 
-  <section class="section">
-    <div class="wrap two-col">
-      <h2>Other things I do</h2>
-      <div class="prose">
-        <p>I am a curious person, a perfectionist and annoyingly obsessive. Here's what I've done extensively, and the list keeps growing:</p>
-        <ul class="ticks">
-          <li><strong>Poetry:</strong> but who wants to read that?</li>
-          <li><strong>Article writer:</strong> see my writing below.</li>
-          <li><strong>Stand-up comedian:</strong> Comedy Central special, live shows, improv.</li>
-          <li><strong>TV &amp; radio producer:</strong> segments for MTV Lebanon and Kuwaiti radio.</li>
-          <li><strong>Corporate master of ceremonies:</strong> basically a presentable and well-spoken lad.</li>
-          <li><strong>Technical consultancy for studio builds:</strong> most recently audio and video for a new university in Dubai.</li>
-          <li><strong>Podcaster:</strong> produced a full season of my own podcast, and help companies and brands start theirs.</li>
-          <li><strong>Host:</strong> live and online webinars, workshops and product showcases with gear brands from around the world.</li>
-          <li><strong>Technical reviewer:</strong> film gear, with brands like AABWorld, Sigma, Aputure, DJI and Blackmagic.</li>
-          <li><strong>Radio host:</strong> morning show on 99.7 RKFM, Kuwait's only English station, and host and producer of my own show "International" on 88.8 Kuwait Pulse.</li>
-        </ul>
-        <p class="punch">If you're building a project, who can help you better than an engineer?<br><em>No one. No one can.</em></p>
+        <dl class="skills">
+          <div><dt>Film</dt><dd>Concept, script, pre-production, directing, production and post. Mostly documentaries, awareness campaigns and ads.</dd></div>
+          <div><dt>Content</dt><dd>Concepts built around marketing metrics, then shot and edited.</dd></div>
+          <div><dt>Training</dt><dd>Corporate and private workshops on film, content, gear, sales and brand ambassadorship.</dd></div>
+          <div><dt>Marketing consultancy</dt><dd>Quantitative stunt marketing and unconventional ideas grounded in data.</dd></div>
+          <div><dt>Voice-over</dt><dd>Documentaries, IVR and spots for IKEA, Ooredoo, Zain, AABWorld, Dar Al Shifa Hospital, Jazeera Airways, MBC and more.</dd></div>
+          <div><dt>Radio</dt><dd>Morning show host on 99.7 RKFM, Kuwait's only English station. Host and producer of "International" on 88.8 Kuwait Pulse.</dd></div>
+          <div><dt>Stage</dt><dd>Stand-up comedy (Comedy Central special, live shows, improv) and corporate master of ceremonies.</dd></div>
+          <div><dt>Studios &amp; gear</dt><dd>Studio build consulting, most recently audio and video for a new university in Dubai. Gear reviews and live showcases with Sigma, Aputure, DJI, Blackmagic and others.</dd></div>
+          <div><dt>Podcasts &amp; TV</dt><dd>A full season of my own podcast, launches for brands, and segments for MTV Lebanon and Kuwaiti radio.</dd></div>
+        </dl>
       </div>
+
+      <figure class="nerd">
+        <figcaption><h3>The nerdy stuff</h3><p>Skip it if gear isn't your thing. It's what I love most.</p></figcaption>
+        <div class="screen"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/1b36iaXVTfE" title="Gear and technical content" loading="lazy" allowfullscreen></iframe></div></div>
+      </figure>
     </div>
   </section>
 
-  <section class="section dark">
-    <div class="wrap">
-      <h2>If you don't like nerdy stuff, skip this</h2>
-      <p class="sub">But this is the stuff I really love.</p>
-      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/1b36iaXVTfE" title="Gear and technical content" loading="lazy" allowfullscreen></iframe></div>
+  <!-- WRITING + WORKSHOP -->
+  <section class="band" id="writing">
+    <div class="wrap duo">
+      <a class="tile" href="https://bazaar.town/?s=tarabay" target="_blank" rel="noopener">
+        <h3>40+ articles in Bazaar Magazine</h3>
+        <p>Marketing, self-help and opinion pieces.</p>
+        <span class="go">Read the articles</span>
+      </a>
+      <a class="tile" href="https://www.youtube.com/watch?v=yvJHe4hjSHE" target="_blank" rel="noopener">
+        <h3>Content Mastery workshop</h3>
+        <p>My latest workshop on making content that works.</p>
+        <span class="go">Watch on YouTube</span>
+      </a>
     </div>
   </section>
 
-  <section id="writing" class="section">
-    <div class="wrap two-col">
-      <h2>My writing amalgam</h2>
-      <div class="prose">
-        <p>I've published over 40 articles in <strong>Bazaar Magazine</strong> on marketing, self-help and opinion.</p>
-        <p><a class="btn" href="https://bazaar.town/?s=tarabay" target="_blank" rel="noopener">Read the articles</a></p>
-      </div>
-    </div>
-  </section>
-
-  <section id="contact" class="section contact">
-    <div class="wrap two-col">
+  <!-- CONTACT -->
+  <section class="band dark contact" id="contact">
+    <div class="wrap contact-grid">
       <div>
-        <h2>Let's talk</h2>
-        <p class="sub">Call me, or better yet, let's meet.</p>
-        <p class="contact-line"><a class="btn" href="https://wa.me/19059299956" target="_blank" rel="noopener">Message me on WhatsApp</a></p>
-        <p class="contact-line"><a href="tel:+19059299956">+1 905 929 9956</a></p>
-        <p class="contact-line">Hamilton, Ontario, Canada</p>
-        <div class="socials">
+        <h2>Got a target?</h2>
+        <p class="lede">Call me, or better yet, let's meet.</p>
+        <p><a class="btn" href="https://wa.me/19059299956" target="_blank" rel="noopener">Message me on WhatsApp</a></p>
+        <ul class="details">
+          <li><a href="tel:+19059299956">+1 905 929 9956</a></li>
+          <li>Hamilton, Ontario, Canada</li>
+        </ul>
+        <p class="socials">
           <a href="https://www.instagram.com/georgetarabay" target="_blank" rel="noopener">Instagram</a>
           <a href="https://www.tiktok.com/@george.tarabay" target="_blank" rel="noopener">TikTok</a>
           <a href="https://www.youtube.com/channel/UC4TtBIMIbRA1uM3srL4m38w" target="_blank" rel="noopener">YouTube</a>
-        </div>
+        </p>
       </div>
 
-      <!-- Contact form via Web3Forms (free, 250 messages/month).
-           Replace ACCESS_KEY with the key emailed by web3forms.com. -->
+      <!-- Contact form via Web3Forms (free, 250 messages a month).
+           Replace ACCESS_KEY with the key from web3forms.com. -->
       <form class="form" action="https://api.web3forms.com/submit" method="POST">
         <input type="hidden" name="access_key" value="ACCESS_KEY">
         <input type="hidden" name="subject" value="New inquiry from georgestarabay.com">
-        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
-        <h3>Or send me your inquiry</h3>
-        <label>Name*<input name="name" required></label>
-        <label>Email*<input type="email" name="email" required></label>
-        <label>A number I can reach you on*<input type="tel" name="phone" required></label>
-        <label>Preferred hours to contact you<input name="preferred_hours"></label>
-        <label>Project type*<input name="project_type" required></label>
-        <label>Message*<textarea name="message" rows="5" required></textarea></label>
-        <label>References or links you want to share<input name="references" placeholder="Links to files, decks or videos"></label>
-        <button class="btn" type="submit">Send</button>
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <h3>Send a brief</h3>
+        <div class="row">
+          <label>Name<input name="name" required autocomplete="name"></label>
+          <label>Email<input type="email" name="email" required autocomplete="email"></label>
+        </div>
+        <div class="row">
+          <label>Phone<input type="tel" name="phone" required autocomplete="tel"></label>
+          <label>Best time to call<input name="preferred_hours" placeholder="Optional"></label>
+        </div>
+        <label>Project type<input name="project_type" required placeholder="Campaign, film, live show, training…"></label>
+        <label>Message<textarea name="message" rows="5" required></textarea></label>
+        <label>Links to share<input name="references" placeholder="Optional: decks, videos, references"></label>
+        <button class="btn" type="submit">Send brief</button>
       </form>
     </div>
   </section>
@@ -259,8 +255,26 @@
 </main>
 
 <footer class="footer">
-  <p>&copy; <span id="year">2026</span> Georges Tarabay. All rights reserved.</p>
+  <p>© <span id="year">2026</span> Georges Tarabay</p>
 </footer>
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+
+<script>
+{
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const tc = document.getElementById('timecode');
+  const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (tc && !still) {
+    const t0 = performance.now();
+    const pad = n => String(n).padStart(2, '0');
+    const tick = () => {
+      const s = (performance.now() - t0) / 1000;
+      tc.textContent = `${pad(Math.floor(s / 3600))}:${pad(Math.floor(s / 60) % 60)}:${pad(Math.floor(s) % 60)}:${pad(Math.floor((s % 1) * 24))}`;
+      requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
+  document.querySelectorAll('.menu a').forEach(a => a.addEventListener('click', () => { document.getElementById('menu-toggle').checked = false; }));
+}
+</script>
 </body>
 </html>
