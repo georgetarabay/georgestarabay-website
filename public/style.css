@@ -188,7 +188,7 @@ figcaption p { color: var(--dim); margin: 0; }
 .event { padding: clamp(26px, 3.5vw, 40px); border-radius: var(--r); background: var(--card); border: 1px solid var(--line); box-shadow: var(--shadow); }
 .event h3 { font-size: clamp(1.3rem, 2.3vw, 1.7rem); margin-bottom: .6em; letter-spacing: -.025em; }
 .event p:last-child { color: var(--dim); margin: 0; }
-.roles { grid-column: 1 / -1; list-style: none; margin: 16px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 36px; }
+.roles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 36px; }
 .roles li, .ticks li { padding: 16px 0; border-top: 1px solid var(--line); color: var(--dim); }
 .roles a { color: var(--teal); font-weight: 600; }
 .roles strong, .ticks strong { display: block; color: var(--ink); font-weight: 600; margin-bottom: .2em; }
@@ -307,3 +307,8 @@ figcaption p { color: var(--dim); margin: 0; }
 @media (max-width: 900px) { .piece { display: none; } }
 @media (prefers-reduced-motion: reduce) { .shifter { display: none; } .bridge path { stroke-dashoffset: 0; } .words p { transform: none; font-weight: 800; } }
 @media (prefers-reduced-motion: reduce) { .atmos .m { display: none; } }
+
+/* Extra things I do: a compact list, heading kept small */
+.head.compact { margin-bottom: 12px; }
+.head.compact h2 { font-size: clamp(1.4rem, 2.4vw, 1.9rem); }
+.roles [lang="ar"] { font-family: "Noto Sans Arabic", "Geeza Pro", "Segoe UI", sans-serif; color: var(--ink); font-weight: 600; unicode-bidi: isolate; }
