@@ -44,11 +44,11 @@ const shell = (title, desc, body, depth) => `<!DOCTYPE html>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${esc(title)} · Georges Tarabay</title>
   <meta name="description" content="${esc(desc)}">
-  <meta name="theme-color" content="#F0EEE9">
+  <meta name="theme-color" content="#E7E9EE">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="${depth}style.css?v=14">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Sora:wght@600;800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="${depth}style.css?v=19">
   <link rel="stylesheet" href="${depth}writing/writing.css">
 </head>
 <body class="reading">

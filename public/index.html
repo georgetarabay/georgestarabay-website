@@ -10,12 +10,12 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.georgestarabay.com/">
   <meta property="og:image" content="https://img1.wsimg.com/isteam/ip/65251c89-1cc6-4ef1-aec1-d33348c2cfa7/ABD_2457.jpg/:/rs=w:1200">
-  <meta name="theme-color" content="#F0EEE9">
+  <meta name="theme-color" content="#E7E9EE">
   <link rel="icon" href="assets/brand/mark.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=18">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Sora:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20">
 </head>
 <body class="home">
 <!-- Images still load from the old GoDaddy host. Copy them into /public/assets
@@ -24,7 +24,13 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <div class="atmos" aria-hidden="true"><i class="o1"></i><i class="o2"></i><i class="o3"></i><i class="m"></i>
-  <div class="shifter"><svg viewBox="-1.1 -1.1 2.2 2.2"><defs><linearGradient id="shift-fill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF6B4A"/><stop offset="1" stop-color="#09757A"/></linearGradient></defs><polygon id="shape" points="0,0"/></svg></div>
+  <div class="shifter"><svg viewBox="-1.1 -1.1 2.2 2.2"><defs><linearGradient id="shift-fill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A47CF3"/><stop offset=".55" stop-color="#F3A6CF"/><stop offset="1" stop-color="#FFB07C"/></linearGradient>
+    <radialGradient id="petal" cx=".5" cy=".85" r=".9"><stop offset="0" stop-color="#E6E1EA"/><stop offset=".45" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F7F5FA"/></radialGradient>
+    <radialGradient id="bud" cx=".4" cy=".4" r=".7"><stop offset="0" stop-color="#E5DC8C"/><stop offset="1" stop-color="#9A9A4E"/></radialGradient>
+    <symbol id="blossom" viewBox="-50 -50 100 100"><g>
+      <ellipse cx="0" cy="-24" rx="15" ry="24" fill="url(#petal)"/><ellipse cx="0" cy="-24" rx="15" ry="24" fill="url(#petal)" transform="rotate(72)"/><ellipse cx="0" cy="-24" rx="15" ry="24" fill="url(#petal)" transform="rotate(144)"/><ellipse cx="0" cy="-24" rx="15" ry="24" fill="url(#petal)" transform="rotate(216)"/><ellipse cx="0" cy="-24" rx="15" ry="24" fill="url(#petal)" transform="rotate(288)"/>
+      <circle r="8" fill="url(#bud)"/><g fill="#C9B45A"><circle cx="-4" cy="-9" r="1.6"/><circle cx="6" cy="-7" r="1.6"/><circle cx="9" cy="3" r="1.6"/><circle cx="-8" cy="5" r="1.6"/><circle cx="1" cy="10" r="1.6"/></g>
+    </g></symbol></defs><polygon id="shape" points="0,0"/></svg></div>
 </div>
 <div class="ring" id="ring" aria-hidden="true"><svg viewBox="0 0 485 472" aria-hidden="true"><path class="p1" fill="currentColor" d="M217 0L255 0L273 2L297 7L326 17L290 107L288 111L285 111L266 104L236 101L236 67L227 67L203 70L168 81L147 92L123 110L117 117L140 139L140 142L129 153L116 173L106 198L102 216L102 256L111 288L81 300L81 304L98 334L116 355L139 332L142 332L153 343L171 355L189 363L216 370L236 371L236 337L254 336L275 330L300 390L327 453L324 456L279 469L256 472L236 472L236 439L200 436L172 429L161 424L158 424L157 426L147 453L143 454L124 445L97 428L79 412L77 412L54 388L37 365L21 336L5 289L0 256L0 236L33 236L36 200L48 158L21 148L18 146L18 143L27 124L44 97L54 86L54 84L61 78L61 76L76 61L78 61L84 54L86 54L97 44L117 31L143 18L168 9L193 3Z"/><path class="p2" fill="currentColor" d="M426 45L431 48L431 50L441 59L441 61L456 78L473 105L485 130L485 133L455 145L467 183L472 216L472 256L464 301L454 329L441 355L422 383L404 403L402 403L332 333L332 330L339 324L351 307L363 283L370 256L371 225L366 198L361 185L329 197L321 180L308 166L308 163L378 93L380 93L389 102L389 104L403 120L413 136L423 158L453 146L454 144L452 139L437 111L420 87L403 70L403 68Z"/><path class="p3" fill="currentColor" d="M421 159L392 171L402 202L405 226L403 264L393 301L405 305L419 312L424 312L433 285L438 256L438 216L435 196L425 162Z"/></svg></div>
 
@@ -42,6 +48,17 @@
 </header>
 
 <main id="main">
+  <svg class="blossom b0" style="top:4%;left:-3vw;width:120px;--s:1.0" aria-hidden="true"><use href="#blossom"/></svg>
+  <svg class="blossom b1" style="top:9%;right:-4vw;width:90px;--s:1.2" aria-hidden="true"><use href="#blossom"/></svg>
+  <svg class="blossom b2" style="top:22%;left:2vw;width:70px;--s:0.6" aria-hidden="true"><use href="#blossom"/></svg>
+  <svg class="blossom b1" style="top:31%;right:1vw;width:140px;--s:0.9" aria-hidden="true"><use href="#blossom"/></svg>
+  <svg class="blossom b0" style="top:44%;left:-2vw;width:100px;--s:1.4" aria-hidden="true"><use href="#blossom"/></svg>
+  <svg class="blossom b2" style="top:53%;right:3vw;width:60px;--s:0.7" aria-hidden="true"><use href="#blossom"/></svg>
+  <svg class="blossom b1" style="top:63%;left:4vw;width:130px;--s:1.1" aria-hidden="true"><use href="#blossom"/></svg>
+  <svg class="blossom b0" style="top:74%;right:-3vw;width:110px;--s:0.8" aria-hidden="true"><use href="#blossom"/></svg>
+  <svg class="blossom b2" style="top:86%;left:1vw;width:80px;--s:1.3" aria-hidden="true"><use href="#blossom"/></svg>
+  <svg class="blossom b1" style="top:93%;right:2vw;width:150px;--s:1.0" aria-hidden="true"><use href="#blossom"/></svg>
+
 
   <!-- HERO: his ring mark wraps his portrait, then flies up into the nav -->
   <section class="hero" id="top">
@@ -94,7 +111,7 @@
 
   <!-- WORK -->
   <section class="band has-piece" id="work" data-v>
-    <div class="piece a" aria-hidden="true"><svg viewBox="0 0 485 472"><path fill="currentColor" d="M426 45L431 48L431 50L441 59L441 61L456 78L473 105L485 130L485 133L455 145L467 183L472 216L472 256L464 301L454 329L441 355L422 383L404 403L402 403L332 333L332 330L339 324L351 307L363 283L370 256L371 225L366 198L361 185L329 197L321 180L308 166L308 163L378 93L380 93L389 102L389 104L403 120L413 136L423 158L453 146L454 144L452 139L437 111L420 87L403 70L403 68Z"/></svg></div>
+    <div class="piece a" aria-hidden="true"><svg viewBox="0 0 485 472"><path fill="url(#shift-fill)" d="M426 45L431 48L431 50L441 59L441 61L456 78L473 105L485 130L485 133L455 145L467 183L472 216L472 256L464 301L454 329L441 355L422 383L404 403L402 403L332 333L332 330L339 324L351 307L363 283L370 256L371 225L366 198L361 185L329 197L321 180L308 166L308 163L378 93L380 93L389 102L389 104L403 120L413 136L423 158L453 146L454 144L452 139L437 111L420 87L403 70L403 68Z"/></svg></div>
     <div class="wrap">
       <div data-focus data-v class="head">
         <h2>Selected work</h2>
@@ -157,6 +174,7 @@
         <h2>Engineer first</h2>
         <p class="lede">If you're building something, who better to help than an engineer?</p>
         <svg class="bridge" viewBox="0 0 460 160" aria-hidden="true">
+          <defs><linearGradient id="span" x1="0" x2="1"><stop offset="0" stop-color="#A47CF3"/><stop offset=".5" stop-color="#F3A6CF"/><stop offset="1" stop-color="#FFB07C"/></linearGradient></defs>
           <path class="water" pathLength="1" d="M0 150 Q 60 142 115 150 T 230 150 T 345 150 T 460 150"/>
           <path class="deck" pathLength="1" d="M0 110 H460"/>
           <path pathLength="1" d="M120 140 V18 M340 140 V18"/>
@@ -194,7 +212,7 @@
 
   <!-- EXTRA THINGS I DO -->
   <section class="band dark has-piece" id="stage" data-v>
-    <div class="piece b" aria-hidden="true"><svg viewBox="0 0 485 472"><path fill="currentColor" d="M217 0L255 0L273 2L297 7L326 17L290 107L288 111L285 111L266 104L236 101L236 67L227 67L203 70L168 81L147 92L123 110L117 117L140 139L140 142L129 153L116 173L106 198L102 216L102 256L111 288L81 300L81 304L98 334L116 355L139 332L142 332L153 343L171 355L189 363L216 370L236 371L236 337L254 336L275 330L300 390L327 453L324 456L279 469L256 472L236 472L236 439L200 436L172 429L161 424L158 424L157 426L147 453L143 454L124 445L97 428L79 412L77 412L54 388L37 365L21 336L5 289L0 256L0 236L33 236L36 200L48 158L21 148L18 146L18 143L27 124L44 97L54 86L54 84L61 78L61 76L76 61L78 61L84 54L86 54L97 44L117 31L143 18L168 9L193 3Z"/></svg></div>
+    <div class="piece b" aria-hidden="true"><svg viewBox="0 0 485 472"><path fill="url(#shift-fill)" d="M217 0L255 0L273 2L297 7L326 17L290 107L288 111L285 111L266 104L236 101L236 67L227 67L203 70L168 81L147 92L123 110L117 117L140 139L140 142L129 153L116 173L106 198L102 216L102 256L111 288L81 300L81 304L98 334L116 355L139 332L142 332L153 343L171 355L189 363L216 370L236 371L236 337L254 336L275 330L300 390L327 453L324 456L279 469L256 472L236 472L236 439L200 436L172 429L161 424L158 424L157 426L147 453L143 454L124 445L97 428L79 412L77 412L54 388L37 365L21 336L5 289L0 256L0 236L33 236L36 200L48 158L21 148L18 146L18 143L27 124L44 97L54 86L54 84L61 78L61 76L76 61L78 61L84 54L86 54L97 44L117 31L143 18L168 9L193 3Z"/></svg></div>
     <div class="wrap">
       <div data-focus data-v class="head compact">
         <h2>Extra things I do</h2>
@@ -215,7 +233,7 @@
 
   <!-- ABOUT -->
   <section class="band dark has-piece" id="about" data-v>
-    <div class="piece c" aria-hidden="true"><svg viewBox="0 0 485 472"><path fill="currentColor" d="M421 159L392 171L402 202L405 226L403 264L393 301L405 305L419 312L424 312L433 285L438 256L438 216L435 196L425 162Z"/></svg></div>
+    <div class="piece c" aria-hidden="true"><svg viewBox="0 0 485 472"><path fill="url(#shift-fill)" d="M421 159L392 171L402 202L405 226L403 264L393 301L405 305L419 312L424 312L433 285L438 256L438 216L435 196L425 162Z"/></svg></div>
     <div class="wrap about" data-v>
       <div>
         <h2>About</h2>
