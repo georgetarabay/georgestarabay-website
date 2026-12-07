@@ -276,7 +276,7 @@ figcaption p { color: var(--dim); margin: 0; }
   transform: translate(calc(-50% + var(--p, 0) * 30vw - 15vw), calc(-50% + var(--p, 0) * 20vh)) rotate(calc(var(--p, 0) * 300deg)) scale(calc(.8 + var(--p, 0) * .9)); }
 
 /* The shape-shifter: follows you down the page and becomes a different shape in each section */
-.shifter { position: absolute; right: 2.5vw; top: 50%; width: clamp(64px, 7vw, 112px); aspect-ratio: 1; opacity: calc(var(--sh-o, 0)); transform: translateY(calc(-50% + var(--sh-y, 0) * 1px)) rotate(calc(var(--sh-r, 0) * 1deg)); }
+.shifter { position: absolute; right: max(10px, calc((100vw - min(1200px, 90vw)) / 2 - 90px)); top: 50%; width: clamp(56px, 4.6vw, 84px); aspect-ratio: 1; opacity: calc(var(--sh-o, 0)); transform: translateY(calc(-50% + var(--sh-y, 0) * 1px)) rotate(calc(var(--sh-r, 0) * 1deg)); }
 .shifter svg { width: 100%; height: 100%; overflow: visible; }
 .shifter polygon { fill: url(#shift-fill); }
 
@@ -303,6 +303,7 @@ figcaption p { color: var(--dim); margin: 0; }
 .words span:nth-child(2n+1) { opacity: calc(.2 + .55 * var(--v, 1)); }
 .words span { margin-right: .35em; }
 
-@media (max-width: 900px) { .piece { display: none; } .shifter { right: 8px; width: 52px; } }
+@media (max-width: 1260px) { .shifter { display: none; } }
+@media (max-width: 900px) { .piece { display: none; } }
 @media (prefers-reduced-motion: reduce) { .shifter { display: none; } .bridge path { stroke-dashoffset: 0; } .words p { transform: none; font-weight: 800; } }
 @media (prefers-reduced-motion: reduce) { .atmos .m { display: none; } }
