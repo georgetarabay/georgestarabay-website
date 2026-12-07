@@ -78,16 +78,16 @@ p { margin: 0 0 1em; }
   linear-gradient(rgba(91,227,255,.10), rgba(91,227,255,.10)); mix-blend-mode: normal; }
 .vf { position: fixed; z-index: 15; inset: 78px 2.2vw 2.2vh; pointer-events: none; color: var(--text); font: 500 .8rem/1 var(--body); letter-spacing: .06em; }
 .vf .c { position: absolute; width: 30px; height: 30px; border: 2px solid rgba(233,237,247,.7); transition: border-color .4s ease; }
-.vf .rec, .vf .tc, .vf .meta-l, .vf .meta-r { opacity: calc(.95 - var(--hp, 0) * .35); text-shadow: 0 1px 6px rgba(0,0,0,.6); }
+.vf .rec, .vf .tc, .vf .meta-l, .vf .meta-r { opacity: calc(.95 - var(--hp, 0) * .3); padding: 5px 10px; border-radius: 99px; background: rgba(8,12,28,calc(var(--hp, 0) * .7)); backdrop-filter: blur(calc(var(--hp, 0) * 8px)); -webkit-backdrop-filter: blur(calc(var(--hp, 0) * 8px)); }
 .vf .tl { top: 0; left: 0; border-right: 0; border-bottom: 0; }
 .vf .tr { top: 0; right: 0; border-left: 0; border-bottom: 0; }
 .vf .bl { bottom: 0; left: 0; border-right: 0; border-top: 0; }
 .vf .br { bottom: 0; right: 0; border-left: 0; border-top: 0; }
-.vf .rec { position: absolute; top: 14px; left: 52px; display: flex; gap: 8px; align-items: center; }
+.vf .rec { position: absolute; top: 4px; left: 40px; display: flex; gap: 8px; align-items: center; }
 .vf .rec b { width: 10px; height: 10px; border-radius: 50%; background: var(--rec); box-shadow: 0 0 12px var(--rec); animation: blink 1.2s steps(2, start) infinite; }
-.vf .tc { position: absolute; top: 14px; right: 52px; font-variant-numeric: tabular-nums; }
-.vf .meta-l { position: absolute; bottom: 14px; left: 52px; color: var(--dim); }
-.vf .meta-r { position: absolute; bottom: 14px; right: 52px; color: var(--dim); }
+.vf .tc { position: absolute; top: 4px; right: 40px; font-variant-numeric: tabular-nums; }
+.vf .meta-l { position: absolute; bottom: 4px; left: 40px; color: var(--dim); }
+.vf .meta-r { position: absolute; bottom: 4px; right: 40px; color: var(--dim); }
 .vf .focus { position: absolute; top: 34%; right: 22%; opacity: calc(1 - var(--hp, 0) * 1.6); transform: scale(calc(1 + var(--hp, 0) * .6)); width: clamp(90px, 12vw, 150px); aspect-ratio: 1; border: 1.5px solid var(--cyan); box-shadow: 0 0 0 1px rgba(8,12,28,.3), 0 0 24px rgba(91,227,255,.35); }
 .vf .focus::before, .vf .focus::after { content: ""; position: absolute; background: var(--cyan); }
 .vf .focus::before { left: 50%; top: -10px; bottom: -10px; width: 1px; opacity: .6; }
