@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Sora:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=23">
+  <link rel="stylesheet" href="style.css?v=24">
 </head>
 <body class="home">
 <!-- Images still load from the old GoDaddy host. Copy them into /public/assets
@@ -47,33 +47,8 @@
     <symbol id="blossom" viewBox="-50 -50 100 100"><g>
       <ellipse cx="0" cy="-24" rx="15" ry="24" fill="url(#petal)"/><ellipse cx="0" cy="-24" rx="15" ry="24" fill="url(#petal)" transform="rotate(72)"/><ellipse cx="0" cy="-24" rx="15" ry="24" fill="url(#petal)" transform="rotate(144)"/><ellipse cx="0" cy="-24" rx="15" ry="24" fill="url(#petal)" transform="rotate(216)"/><ellipse cx="0" cy="-24" rx="15" ry="24" fill="url(#petal)" transform="rotate(288)"/>
       <circle r="8" fill="url(#bud)"/><g fill="#C9B45A"><circle cx="-4" cy="-9" r="1.6"/><circle cx="6" cy="-7" r="1.6"/><circle cx="9" cy="3" r="1.6"/><circle cx="-8" cy="5" r="1.6"/><circle cx="1" cy="10" r="1.6"/></g>
-    </g></symbol>
-    <!-- Turns video thumbnails into flat, screen-printed illustrations in the site palette, with ink outlines -->
-    <filter id="illustrate" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
-  <feGaussianBlur in="SourceGraphic" stdDeviation="2.2" result="soft"/>
-  <feColorMatrix in="soft" type="matrix" values=".3 .59 .11 0 0  .3 .59 .11 0 0  .3 .59 .11 0 0  0 0 0 1 0" result="gray"/>
-  <feComponentTransfer in="gray" result="lift"><feFuncR type="gamma" amplitude="1.12" exponent=".72" offset="0"/><feFuncG type="gamma" amplitude="1.12" exponent=".72" offset="0"/><feFuncB type="gamma" amplitude="1.12" exponent=".72" offset="0"/></feComponentTransfer>
-  <feComponentTransfer in="lift" result="tones">
-    <feFuncR type="discrete" tableValues=".20 .42 .64 .86 .95 1 .98 .99"/>
-    <feFuncG type="discrete" tableValues=".20 .32 .49 .58 .65 .72 .86 .97"/>
-    <feFuncB type="discrete" tableValues=".34 .66 .95 .90 .81 .55 .78 .96"/>
-  </feComponentTransfer>
-  <feConvolveMatrix in="gray" order="3" kernelMatrix="-1 -1 -1 -1 8 -1 -1 -1 -1" divisor="1" preserveAlpha="true" result="edge"/>
-  <feColorMatrix in="edge" type="matrix" values="0 0 0 0 0.09  0 0 0 0 0.09  0 0 0 0 0.12  2.2 2.2 2.2 0 -0.55" result="lines"/>
-  <feMorphology in="lines" operator="dilate" radius=".3" result="ink"/>
-  <feMerge><feMergeNode in="tones"/><feMergeNode in="ink"/></feMerge>
-</filter></defs></svg>
+    </g></symbol></defs></svg>
 <main id="main">
-  <svg class="blossom b0" style="top:4%;left:-3vw;width:120px;--s:1.0" aria-hidden="true"><use href="#blossom"/></svg>
-  <svg class="blossom b1" style="top:9%;right:-4vw;width:90px;--s:1.2" aria-hidden="true"><use href="#blossom"/></svg>
-  <svg class="blossom b2" style="top:22%;left:2vw;width:70px;--s:0.6" aria-hidden="true"><use href="#blossom"/></svg>
-  <svg class="blossom b1" style="top:31%;right:1vw;width:140px;--s:0.9" aria-hidden="true"><use href="#blossom"/></svg>
-  <svg class="blossom b0" style="top:44%;left:-2vw;width:100px;--s:1.4" aria-hidden="true"><use href="#blossom"/></svg>
-  <svg class="blossom b2" style="top:53%;right:3vw;width:60px;--s:0.7" aria-hidden="true"><use href="#blossom"/></svg>
-  <svg class="blossom b1" style="top:63%;left:4vw;width:130px;--s:1.1" aria-hidden="true"><use href="#blossom"/></svg>
-  <svg class="blossom b0" style="top:74%;right:-3vw;width:110px;--s:0.8" aria-hidden="true"><use href="#blossom"/></svg>
-  <svg class="blossom b2" style="top:86%;left:1vw;width:80px;--s:1.3" aria-hidden="true"><use href="#blossom"/></svg>
-  <svg class="blossom b1" style="top:93%;right:2vw;width:150px;--s:1.0" aria-hidden="true"><use href="#blossom"/></svg>
 
 
   <!-- HERO: his ring mark wraps his portrait, then flies up into the nav -->
@@ -121,7 +96,7 @@
         <h2>Showreel</h2>
         <p>A cut of my recent work.</p>
       </div>
-      <div data-focus data-v class="screen grow"><svg class="corner-bloom" aria-hidden="true"><use href="#blossom"/></svg><div class="video yt" data-id="nTPQb24dt1s" data-title="Georges Tarabay showreel"><button class="poster" type="button" aria-label="Play: Georges Tarabay showreel"><img src="https://i.ytimg.com/vi/nTPQb24dt1s/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/nTPQb24dt1s/hqdefault.jpg'" alt="" loading="lazy"><span class="playbtn" aria-hidden="true"></span></button></div></div>
+      <div data-focus data-v class="screen grow"><div class="video yt" data-id="nTPQb24dt1s" data-title="Georges Tarabay showreel"><button class="poster" type="button" aria-label="Play: Georges Tarabay showreel"><img src="https://i.ytimg.com/vi/nTPQb24dt1s/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/nTPQb24dt1s/hqdefault.jpg'" alt="" loading="lazy"><span class="playbtn" aria-hidden="true"></span></button></div></div>
     </div>
   </section>
 
@@ -135,7 +110,7 @@
       </div>
 
       <article data-focus class="job feature">
-        <div class="job-media screen"><svg class="corner-bloom small" aria-hidden="true"><use href="#blossom"/></svg><div class="video yt" data-id="VqZSnQjVedg" data-title="CHERY TIGGO 8 MAX campaign"><button class="poster" type="button" aria-label="Play: CHERY TIGGO 8 MAX campaign"><img src="https://i.ytimg.com/vi/VqZSnQjVedg/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/VqZSnQjVedg/hqdefault.jpg'" alt="" loading="lazy"><span class="playbtn" aria-hidden="true"></span></button></div></div>
+        <div class="job-media screen"><div class="video yt" data-id="VqZSnQjVedg" data-title="CHERY TIGGO 8 MAX campaign"><button class="poster" type="button" aria-label="Play: CHERY TIGGO 8 MAX campaign"><img src="https://i.ytimg.com/vi/VqZSnQjVedg/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/VqZSnQjVedg/hqdefault.jpg'" alt="" loading="lazy"><span class="playbtn" aria-hidden="true"></span></button></div></div>
         <div class="job-text">
           <p class="when">February 2022, for Chery Alghanim</p>
           <h3>TIGGO 8 MAX: a launch built on candid moments</h3>
