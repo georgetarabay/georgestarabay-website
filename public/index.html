@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
 <!-- Images still load from the old GoDaddy host. Copy them into /public/assets
@@ -146,7 +146,7 @@
     </div>
   </section>
 
-  <!-- CLIENTS: logos run past like 35mm film strips -->
+  <!-- CLIENTS: logos run past like 35mm film strips, grouped by category -->
   <section class="band clients" aria-labelledby="clients-title">
     <div class="wrap">
       <div class="head">
@@ -154,12 +154,7 @@
         <p>Brands and institutions I've made work for.</p>
       </div>
     </div>
-    <p class="sr">Clients include Mohammed bin Rashid Al Maktoum Global Initiatives, Jaber Al-Ahmed Cultural Centre, Alghanim Industries, Expo 2020 Dubai, CHERY, Sigma, Jumeirah, Four Seasons, Alshaya Group, ABK, IKEA, NIVEA, Careem, Boutiqaat, X-cite, Bosch, Agility, talabat, VisionBody, Al-Hajery, ITP Publishing, Safat Home, Nestlé, McDonald's, H&amp;M, GIG Kuwait, Al Mulla Group, Taco Bell, Lexus, Shamal Azzour, rehlat, Roche, Dar Al Shifa Hospital, Geely, BMW, Mercedes-Benz, Mastara, Canon and AABWorld.</p>
-    <div class="reels-wrap">
-      <div class="strip s1" aria-hidden="true"><div class="track"><span class="logo-row" style="--y0:40;--rh:217"></span><span class="logo-row" style="--y0:317;--rh:268"></span><span class="logo-row" style="--y0:40;--rh:217"></span><span class="logo-row" style="--y0:317;--rh:268"></span></div></div>
-      <div class="strip s2" aria-hidden="true"><div class="track"><span class="logo-row" style="--y0:648;--rh:171"></span><span class="logo-row" style="--y0:879;--rh:221"></span><span class="logo-row" style="--y0:1160;--rh:285"></span><span class="logo-row" style="--y0:648;--rh:171"></span><span class="logo-row" style="--y0:879;--rh:221"></span><span class="logo-row" style="--y0:1160;--rh:285"></span></div></div>
-      <div class="strip s3" aria-hidden="true"><div class="track"><span class="logo-row" style="--y0:1505;--rh:228"></span><span class="logo-row" style="--y0:1792;--rh:250"></span><span class="logo-row" style="--y0:1505;--rh:228"></span><span class="logo-row" style="--y0:1792;--rh:250"></span></div></div>
-    </div>
+    <div class="reels-wrap" id="reels"></div>
   </section>
 
   <!-- STAGE -->
@@ -235,7 +230,7 @@
         <p><a class="btn" href="https://wa.me/19059299956" target="_blank" rel="noopener">Message me on WhatsApp</a></p>
         <ul class="details">
           <li><a href="tel:+19059299956">+1 905 929 9956</a></li>
-          <li>Based in the GTA. Working across the world.</li>
+          <li>Based in the GTA, Canada. Working across the world.</li>
         </ul>
         <p class="socials">
           <a href="https://www.instagram.com/georgetarabay" target="_blank" rel="noopener">Instagram</a>
@@ -297,6 +292,48 @@
     };
     requestAnimationFrame(tick);
   }
+
+  // Client logos. Sheet logos are cut from one image: [x0, x1, y0, y1] in its 2560px-wide pixels.
+  const SHEET = 'https://img1.wsimg.com/isteam/ip/65251c89-1cc6-4ef1-aec1-d33348c2cfa7/CLIENTS-LOGOS.png/:/rs=w:2560';
+  const L = {
+    'Mohammed bin Rashid Al Maktoum Global Initiatives': [59, 637, 40, 257], '_unnamed': [677, 1015, 40, 257],
+    'Jaber Al-Ahmed Cultural Centre': [1108, 1499, 40, 257], 'Alghanim Industries': [1586, 2063, 40, 257], 'Expo 2020 Dubai': [2149, 2512, 40, 257],
+    'CHERY': [48, 378, 317, 585], 'Sigma': [433, 888, 317, 585], 'Jumeirah': [942, 1361, 317, 585], 'Four Seasons': [1415, 1814, 317, 585],
+    'Alshaya Group': [1868, 2152, 317, 585], 'ABK': [2205, 2512, 317, 585],
+    'IKEA': [49, 469, 648, 819], 'NIVEA': [558, 951, 648, 819], 'Careem': [1040, 1507, 648, 819], 'Boutiqaat': [1603, 2034, 648, 819], 'X-cite': [2126, 2511, 648, 819],
+    'Bosch': [51, 526, 879, 1100], 'Agility': [589, 969, 879, 1100], 'talabat': [1105, 1575, 879, 1100], 'VisionBody': [1640, 2018, 879, 1100], 'Al-Hajery': [2088, 2511, 879, 1100],
+    'ITP Publishing': [77, 342, 1160, 1445], 'Safat Home': [421, 679, 1160, 1445], 'Nestlé': [762, 970, 1160, 1445], "McDonald's": [1049, 1281, 1160, 1445],
+    'H&M': [1359, 1628, 1160, 1445], 'GIG Kuwait': [1706, 1930, 1160, 1445], 'Al Mulla Group': [2008, 2253, 1160, 1445], 'Taco Bell': [2331, 2512, 1160, 1445],
+    'Lexus': [48, 403, 1505, 1733], 'Shamal Azzour': [444, 929, 1505, 1733], 'rehlat': [1012, 1365, 1505, 1733], 'Roche': [1448, 1819, 1505, 1733],
+    'Dar Al Shifa Hospital': [1902, 2118, 1505, 1733], 'Geely': [2217, 2512, 1505, 1733],
+    'BMW': [89, 285, 1792, 2042], 'Mercedes-Benz': [441, 832, 1792, 2042], 'Mastara': [988, 1470, 1792, 2042], 'Canon': [1625, 2107, 1792, 2042], 'AABWorld': [2262, 2471, 1792, 2042]
+  };
+  const FILES = { 'Lobby': ['assets/clients/lobby.webp', 'dark'], 'CardX': ['assets/clients/cardx.svg', 'light'] };
+  const GROUPS = [
+    ['Global names', ['Expo 2020 Dubai', 'IKEA', 'H&M', 'Four Seasons', 'Jumeirah', 'Canon', 'Bosch', 'Roche', 'NIVEA', 'Mohammed bin Rashid Al Maktoum Global Initiatives', 'Alghanim Industries']],
+    ['Automotive', ['BMW', 'Mercedes-Benz', 'Lexus', 'CHERY', 'Geely']],
+    ['Food & beverage', ["McDonald's", 'Taco Bell', 'Nestlé', 'talabat', 'Lobby', 'Alshaya Group']],
+    ['Tech, retail & more', ['CardX', 'Sigma', 'AABWorld', 'X-cite', 'Careem', 'Boutiqaat', 'Agility', 'rehlat', 'GIG Kuwait', 'ABK', 'ITP Publishing', 'Safat Home', 'Al Mulla Group', 'VisionBody', 'Dar Al Shifa Hospital', 'Shamal Azzour', 'Mastara', 'Jaber Al-Ahmed Cultural Centre', 'Al-Hajery', '_unnamed']]
+  ];
+  const pad = 14;
+  const tile = name => {
+    if (FILES[name]) { const [src, tone] = FILES[name]; return `<img class="logo-file ${tone}" src="${src}" alt="" loading="lazy">`; }
+    const [x0, x1, y0, y1] = L[name];
+    return `<span class="logo-cut" style="--x0:${x0 - pad};--w:${x1 - x0 + 2 * pad};--y0:${y0};--rh:${y1 - y0};--src:url('${SHEET}')"></span>`;
+  };
+  const reels = document.getElementById('reels');
+  if (reels) {
+    reels.innerHTML = GROUPS.map(([label, names], i) => {
+      let set = names.map(tile).join('');
+      const reps = names.length < 8 ? 4 : 2;
+      return `<div class="strip s${i + 1}">
+        <p class="slate">${label.replace(/&/g, '&amp;')}</p>
+        <p class="sr">${label.replace(/&/g, '&amp;')}: ${names.filter(n => n[0] !== '_').join(', ').replace(/&/g, '&amp;')}.</p>
+        <div class="track" aria-hidden="true">${set.repeat(reps)}</div>
+      </div>`;
+    }).join('');
+  }
+
   document.querySelectorAll('.menu a').forEach(a => a.addEventListener('click', () => { document.getElementById('menu-toggle').checked = false; }));
 }
 </script>

@@ -102,23 +102,29 @@ figcaption { padding-top: 16px; }
 figcaption h3 { margin-bottom: .35em; }
 figcaption p { color: var(--dim); margin: 0; }
 
-/* Clients: film strips */
+/* Clients: film strips, one per category */
 .clients { overflow: hidden; }
-.clients .head { margin-bottom: 56px; }
-.reels-wrap { display: grid; gap: 34px; padding: 10px 0 20px; }
-.strip { --h: clamp(54px, 7vw, 84px); --sprocket: 14px; position: relative; width: 112%; margin-left: -6%; padding: calc(var(--sprocket) + 10px) 0; background:
+.clients .head { margin-bottom: 48px; }
+.reels-wrap { display: grid; gap: 40px; padding: 10px 0 24px; }
+.strip { --h: clamp(44px, 5.6vw, 68px); --sprocket: 14px; position: relative; width: 112%; margin-left: -6%; padding: calc(var(--sprocket) + 12px) 0; background:
     radial-gradient(circle at 50% 50%, var(--night) 0 3.2px, transparent 3.8px) 0 6px / 22px var(--sprocket) repeat-x,
     radial-gradient(circle at 50% 50%, var(--night) 0 3.2px, transparent 3.8px) 0 calc(100% - 6px) / 22px var(--sprocket) repeat-x,
     #1B2550;
   border-block: 1px solid rgba(91,227,255,.25); box-shadow: 0 20px 50px rgba(0,0,0,.35); }
-.strip.s1 { transform: rotate(-2deg); }
+.strip.s1 { transform: rotate(-1.6deg); }
 .strip.s2 { transform: rotate(1.2deg); background-color: #141C40; }
 .strip.s3 { transform: rotate(-1deg); }
-.track { display: flex; width: max-content; animation: roll 70s linear infinite; }
-.strip.s2 .track { animation-direction: reverse; animation-duration: 90s; }
-.strip.s3 .track { animation-duration: 80s; }
+.strip.s4 { transform: rotate(1.4deg); background-color: #141C40; }
+.slate { position: absolute; z-index: 2; top: -13px; left: calc(6% / 1.12 + 5vw); margin: 0; padding: 4px 12px; border-radius: 6px; background: var(--cyan); color: var(--night); font: 600 .82rem/1.3 var(--body); box-shadow: 0 6px 18px rgba(0,0,0,.35); }
+.track { display: flex; align-items: center; width: max-content; animation: roll 80s linear infinite; }
+.strip.s2 .track, .strip.s4 .track { animation-direction: reverse; }
+.strip.s2 .track { animation-duration: 55s; }
+.strip.s3 .track { animation-duration: 60s; }
+.strip.s4 .track { animation-duration: 120s; }
 .strip:hover .track { animation-play-state: paused; }
-.logo-row { flex: none; height: var(--h); width: calc(var(--h) * 2560 / var(--rh)); margin-right: calc(var(--h) * .9); background: url("https://img1.wsimg.com/isteam/ip/65251c89-1cc6-4ef1-aec1-d33348c2cfa7/CLIENTS-LOGOS.png/:/rs=w:2560") no-repeat; background-size: 100% auto; background-position: 0 calc(var(--h) * var(--y0) / var(--rh) * -1); filter: invert(1) grayscale(1) brightness(1.1); mix-blend-mode: screen; opacity: .9; }
+.logo-cut { flex: none; height: var(--h); width: calc(var(--h) * var(--w) / var(--rh)); margin-right: calc(var(--h) * .8); background: var(--src) no-repeat; background-size: calc(var(--h) * 2560 / var(--rh)) auto; background-position: calc(var(--h) * var(--x0) / var(--rh) * -1) calc(var(--h) * var(--y0) / var(--rh) * -1); filter: invert(1) grayscale(1) brightness(1.1); mix-blend-mode: screen; opacity: .9; }
+.logo-file { flex: none; height: calc(var(--h) * .72); width: auto; margin-right: calc(var(--h) * .8); opacity: .9; }
+.logo-file.dark { filter: invert(1) grayscale(1) brightness(1.2); }
 @keyframes roll { to { transform: translateX(-50%); } }
 
 /* Work */
@@ -245,6 +251,6 @@ figcaption p { color: var(--dim); margin: 0; }
   html { scroll-behavior: auto; }
   .vf .rec b { animation: none; }
   .btn, .tile { transition: none; }
-  .track { animation: none; flex-wrap: wrap; width: auto; }
+  .track { animation: none; flex-wrap: wrap; width: auto; row-gap: 18px; padding: 0 5vw; }
   .strip { width: 100%; margin: 0; transform: none !important; }
 }
