@@ -1,0 +1,33 @@
+/* C · Happy Cobalt. Inspired by Caffè Design (caffe.design):
+   playful confidence, cobalt with blush, tomato and butter, chunky friendly type and rounded colour blocks. */
+:root {
+  --paper: #FFF9F4; --mist: #FFEFE6; --card: #FFFFFF; --ink: #161A3A; --text: #161A3A; --dim: #555B7A;
+  --accent: #2E4BFF; --glow: linear-gradient(120deg, #2E4BFF, #8C6CFF 50%, #FF8FAE);
+  --line: rgba(22,26,58,.12); --shadow: 0 22px 50px -28px rgba(46,75,255,.35); --nav-bg: rgba(255,249,244,.85);
+  --g1: rgba(255,199,214,.45); --g2: rgba(46,75,255,.12); --g3: rgba(255,224,138,.45);
+  --display: "Bricolage Grotesque", "Arial", sans-serif; --r: 28px;
+}
+.sample-c h1, .sample-c h2, .sample-c .big, .sample-c .tracks h3 { font-weight: 800; letter-spacing: -.035em; text-transform: none; }
+.sample-c .hero h1 { font-size: clamp(3rem, 7.6vw, 7rem); }
+.sample-c .hero h1::after { content: ""; display: block; width: 1.1em; height: .16em; margin-top: .18em; border-radius: 99px; background: #FF5A4E; }
+.sample-c .ring .p2, .sample-c .mark-static .p2 { fill: #FF5A4E; }
+.sample-c .hero-stage::before { background: radial-gradient(closest-side, rgba(255,199,214,.9), rgba(255,224,138,.6) 60%, transparent); }
+.sample-c .disc::after { background: none; }
+.sample-c .big { font-weight: 600; }
+.sample-c .tracks a { backdrop-filter: none; border: 0; }
+.sample-c .tracks li:nth-child(1) a { background: #FFC7D6; } .sample-c .tracks li:nth-child(2) a { background: #FFE08A; }
+.sample-c .tracks h3 { color: var(--ink); }
+.sample-c .also li { backdrop-filter: none; border: 2px solid var(--ink); box-shadow: 6px 6px 0 var(--ink); }
+.sample-c .result { border: 2px solid var(--ink); box-shadow: 6px 6px 0 #2E4BFF; backdrop-filter: none; }
+.sample-c .result > strong { background: none; color: #2E4BFF; }
+.sample-c .when { color: #2E4BFF; font-weight: 700; }
+.sample-c .btn { background: #2E4BFF; } .sample-c .btn.ghost { background: transparent; border: 2px solid var(--ink); }
+.sample-c .menu a.menu-cta { background: #2E4BFF; }
+.sample-c .screen { background: #fff; border: 2px solid var(--ink); box-shadow: 8px 8px 0 #FF5A4E; backdrop-filter: none; }
+.sample-c .panel { background: #2E4BFF; color: #fff; }
+.sample-c .contact h2 { color: #fff; } .sample-c .contact .lede, .sample-c .details, .sample-c .socials a { color: rgba(255,255,255,.88); }
+.sample-c .contact .btn { background: #FFE08A; color: var(--ink); }
+.sample-c .form { background: #fff; }
+.sample-c .words .w1 { color: var(--ink); font-style: normal; }
+.sample-c .strip { border-block: 2px solid var(--ink); }
+.sample-c .footer { background: #161A3A !important; }

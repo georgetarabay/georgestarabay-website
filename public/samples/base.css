@@ -1,0 +1,8 @@
+/* Shared rules for the design samples: calmer than the live preview, no floating decoration */
+.sample .shifter, .sample .piece, .sample .atmos .m, .sample .blossom, .sample .corner-bloom { display: none !important; }
+.sample .head h2 { font-weight: inherit; letter-spacing: inherit; }
+.sample-switch { position: fixed; z-index: 40; left: 50%; bottom: 14px; transform: translateX(-50%); display: flex; gap: 4px; align-items: center; padding: 5px; border-radius: 99px; background: rgba(20,20,24,.88); color: #fff; font: 500 .82rem/1 var(--body); box-shadow: 0 14px 40px -12px rgba(0,0,0,.45); backdrop-filter: blur(10px); }
+.sample-switch span { padding: 0 10px; opacity: .75; white-space: nowrap; }
+.sample-switch a { color: #fff; text-decoration: none; padding: 8px 12px; border-radius: 99px; white-space: nowrap; }
+.sample-switch a[aria-current] { background: #fff; color: #141418; font-weight: 600; }
+@media (max-width: 600px) { .sample-switch span { display: none; } .sample-switch a { padding: 8px 10px; } }
