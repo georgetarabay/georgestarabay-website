@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=9">
+  <link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
 <!-- Images still load from the old GoDaddy host. Copy them into /public/assets
@@ -38,8 +38,9 @@
   <label for="menu-toggle" class="menu-button"><span class="sr">Menu</span><i></i><i></i></label>
   <nav class="menu" aria-label="Main">
     <a href="#work">Work</a>
-    <a href="#stage">Hosting</a>
     <a href="#build">Engineering</a>
+    <a href="#stage">Hosting</a>
+    <a href="writing/">Writing</a>
     <a href="#about">About</a>
     <a href="#contact" class="menu-cta">Hire me</a>
   </nav>
@@ -52,7 +53,7 @@
     <div class="hero-bg" aria-hidden="true"></div>
     <div class="hero-copy">
       <h1>A creative hitman.</h1>
-      <p class="lede">Campaigns that move people, events that hold a room, and the tech that makes it work. Mission accepted.</p>
+      <p class="lede">Campaigns and films that move people, events that hold the room, and the tech that makes it work. Mission accepted.</p>
       <div class="actions">
         <a class="btn" href="#reel">Watch the showreel</a>
         <a class="btn ghost" href="#contact">Start a project</a>
@@ -100,16 +101,7 @@
         <p>Campaigns, launches and live shows across the Gulf.</p>
       </div>
 
-      <article data-focus class="job">
-        <div class="job-media screen"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/wpnS_sRF1Gs" title="EXEED teasers" loading="lazy" allowfullscreen></iframe></div></div>
-        <div class="job-text">
-          <p class="when">June 2022, for Alghanim Industries</p>
-          <h3>EXEED: a luxury brand launched in four teasers</h3>
-          <p>One of Kuwait's three largest holding companies was bringing a new luxury car brand to market. The cars came out of years of European R&amp;D, so the films open on a cocoon and a birth. Spelled in Arabic, EXEED rhymes with the words for power, luxury, tech and design, so each teaser carried one of them inside the brand's own name.</p>
-        </div>
-      </article>
-
-      <article data-focus class="job flip">
+      <article data-focus class="job feature">
         <div class="job-media screen"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/VqZSnQjVedg" title="CHERY TIGGO 8 MAX campaign" loading="lazy" allowfullscreen></iframe></div></div>
         <div class="job-text">
           <p class="when">February 2022, for Chery Alghanim</p>
@@ -119,14 +111,24 @@
         </div>
       </article>
 
-      <article data-focus class="job">
-        <div class="job-media screen"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/kuVxazPrEGs" title="Kuwait TV coverage of the Kuwait Pavilion opening ceremony" loading="lazy" allowfullscreen></iframe></div></div>
-        <div class="job-text">
-          <p class="when">2021, Expo 2020 Dubai</p>
-          <h3>Kuwait Pavilion opening ceremony</h3>
-          <p>Technical and creative producer in the core team behind the opening ceremony, with almost 80 people flown in from Kuwait. I shaped the concept, ran sound, lighting and logistics, wrote the specs, riders and contingency plans, and produced the screen content. The video is Kuwait TV's coverage.</p>
-        </div>
-      </article>
+      <ul data-focus class="also">
+        <li>
+          <div>
+            <p class="when">June 2022, for Alghanim Industries</p>
+            <h3>EXEED: a luxury brand launched in four teasers</h3>
+            <p>The cars came out of years of European R&amp;D, so the films open on a cocoon and a birth. In Arabic, EXEED rhymes with power, luxury, tech and design, so each teaser carried one of them inside the name.</p>
+          </div>
+          <button class="btn ghost play" type="button" data-video="wpnS_sRF1Gs" data-title="EXEED teasers">Watch</button>
+        </li>
+        <li>
+          <div>
+            <p class="when">2021, Expo 2020 Dubai</p>
+            <h3>Kuwait Pavilion opening ceremony</h3>
+            <p>Technical and creative producer in the core team, with almost 80 people flown in from Kuwait: concept, sound, lighting, logistics, specs and the show's screen content.</p>
+          </div>
+          <button class="btn ghost play" type="button" data-video="kuVxazPrEGs" data-title="Kuwait TV coverage of the Kuwait Pavilion opening ceremony">Watch</button>
+        </li>
+      </ul>
 
       <details data-focus class="more">
         <summary>More clips</summary>
@@ -139,12 +141,31 @@
             <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/YdoGz5W31Gk" title="160 man hours and 13,000 pictures" loading="lazy" allowfullscreen></iframe></div>
             <figcaption><h3>160 hours, 13,000 photos</h3><p>A long question with a three-minute answer.</p></figcaption>
           </figure>
-          <figure>
+          <figure class="portrait">
             <div class="video"><video controls preload="none" playsinline src="https://img1.wsimg.com/blobby/go/65251c89-1cc6-4ef1-aec1-d33348c2cfa7/video/Chucks%20BBQ%20Box.mp4"></video></div>
             <figcaption><h3>Same idea, with humans</h3><p>It sounds crazy because it is.</p></figcaption>
           </figure>
         </div>
       </details>
+    </div>
+  </section>
+
+  <!-- ENGINEERING -->
+  <section class="band" id="build" data-scene="Engineering">
+    <div class="wrap build">
+      <div>
+        <h2>Engineer first</h2>
+        <p class="lede">If you're building something, who better to help than an engineer?</p>
+      </div>
+      <div>
+        <p>Trained as a civil engineer, I still tackle problems and engineer the solutions, be it in strategy, tech or production.</p>
+        <ul class="ticks">
+          <li><strong>Apps and websites</strong> Planned, designed and built around what the business needs.</li>
+          <li><strong>Studio builds</strong> Audio and video consulting, most recently for a new university in Dubai.</li>
+          <li><strong>Technical production</strong> Live shows and venues, like a full technical handover at the Jaber Al-Ahmed Cultural Centre: assets documented, procedures written and an in-house team trained.</li>
+          <li><strong>Gear</strong> Reviews and training with Sigma, Aputure, DJI, Blackmagic and AABWorld.</li>
+        </ul>
+      </div>
     </div>
   </section>
 
@@ -178,31 +199,12 @@
           <p>Hosted the event featuring Australian BASE jumper Chris "Douggs" McDougall and freestyle football world champion Andrew Henderson.</p>
         </article>
         <ul data-focus class="roles">
-          <li><strong>Radio host</strong> Morning show on 99.7 RKFM, Kuwait's only English station, and my own show "International" on 88.8 Kuwait Pulse.</li>
+          <li><strong>Radio and TV host</strong> Morning show on 99.7 RKFM, Kuwait's only English station, and my own show "International" on 88.8 Kuwait Pulse.</li>
           <li><strong>Stand-up comedian</strong> Comedy Central special, live shows and improv.</li>
           <li><strong>Corporate MC and webinar host</strong> Brand events and live product showcases with gear brands worldwide.</li>
           <li><strong>Voice-over</strong> IKEA, Ooredoo, Zain, Jazeera Airways, MBC, Dar Al Shifa Hospital and more.</li>
-          <li><strong>Writer</strong> 40+ articles on marketing, self-help and opinion in Bazaar Magazine. <a href="https://bazaar.town/?s=tarabay" target="_blank" rel="noopener">Read them</a>.</li>
+          <li><strong>Writer</strong> 40+ columns on marketing, work and life, first published in Bazaar Magazine. <a href="writing/">Read them here</a>.</li>
           <li><strong>Podcaster</strong> A full season of my own podcast, and launches for brands starting theirs.</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- ENGINEERING -->
-  <section class="band" id="build" data-scene="Engineering">
-    <div class="wrap build">
-      <div>
-        <h2>Engineer first</h2>
-        <p class="lede">If you're building something, who better to help than an engineer?</p>
-      </div>
-      <div>
-        <p>Trained as a civil engineer, I still tackle problems and engineer the solutions, be it in strategy, tech or production.</p>
-        <ul class="ticks">
-          <li><strong>Apps and websites</strong> Planned, designed and built around what the business needs.</li>
-          <li><strong>Studio builds</strong> Audio and video consulting, most recently for a new university in Dubai.</li>
-          <li><strong>Technical production</strong> Live shows and venues, like a full technical handover at the Jaber Al-Ahmed Cultural Centre: assets documented, procedures written and an in-house team trained.</li>
-          <li><strong>Gear</strong> Reviews and training with Sigma, Aputure, DJI, Blackmagic and AABWorld.</li>
         </ul>
       </div>
     </div>
@@ -216,7 +218,7 @@
         <p class="lede">Curious, a perfectionist and annoyingly obsessive. I keep adding to the list.</p>
       </div>
       <dl data-focus class="facts">
-        <div><dt>Education</dt><dd>Master's in civil engineering, USJ-ESIB, Lebanon. American Film Showcase scholarships in script writing (2016), documentary production (2017) and sitcom writing (2019).</dd></div>
+        <div><dt>Education</dt><dd>Master's in civil engineering.</dd></div>
         <div><dt>Languages</dt><dd>Arabic, French, English, Spanish, Russian and Mandarin. I also know the difference between "you're" and "your".</dd></div>
         <div><dt>Training</dt><dd>Corporate and private workshops on film, content, sales and brand ambassadorship. <a href="https://www.youtube.com/watch?v=yvJHe4hjSHE" target="_blank" rel="noopener">Watch my Content Mastery workshop</a>.</dd></div>
       </dl>
@@ -274,6 +276,11 @@
   </section>
 
 </main>
+
+<dialog class="lightbox" id="lightbox" aria-label="Video">
+  <button class="close" type="button" aria-label="Close video">×</button>
+  <div class="screen"><div class="video" id="lightbox-video"></div></div>
+</dialog>
 
 <footer class="footer">
   <p>© <span id="year">2026</span> Georges Tarabay</p>
@@ -361,6 +368,19 @@
     if (e.isIntersecting) scene.textContent = `Scene ${scenes.indexOf(e.target) + 1} · ${e.target.dataset.scene}`;
   }), { rootMargin: '-45% 0px -45% 0px' });
   scenes.forEach(el => so.observe(el));
+
+
+  // Click-to-watch videos open in a lightbox
+  const lb = document.getElementById('lightbox');
+  const lbv = document.getElementById('lightbox-video');
+  document.querySelectorAll('.play').forEach(b => b.addEventListener('click', () => {
+    lbv.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${b.dataset.video}?autoplay=1" title="${b.dataset.title}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+    lb.showModal();
+  }));
+  const shut = () => { lb.close(); };
+  lb.querySelector('.close').addEventListener('click', shut);
+  lb.addEventListener('click', e => { if (e.target === lb) shut(); });
+  lb.addEventListener('close', () => { lbv.innerHTML = ''; });
 
   document.querySelectorAll('.menu a').forEach(a => a.addEventListener('click', () => { document.getElementById('menu-toggle').checked = false; }));
 }
