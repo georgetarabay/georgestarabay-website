@@ -348,3 +348,4 @@ main { position: relative; }
 .bridge .water { stroke: rgba(164,124,243,.35); }
 @media (max-width: 900px) { .blossom { width: 64px !important; } .blossom.b2 { display: none; } }
 @media (prefers-reduced-motion: reduce) { .blossom { transform: none; } }
+.defs { position: absolute; width: 0; height: 0; overflow: hidden; }
