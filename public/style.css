@@ -102,9 +102,24 @@ figcaption { padding-top: 16px; }
 figcaption h3 { margin-bottom: .35em; }
 figcaption p { color: var(--dim); margin: 0; }
 
-/* Clients */
-.clients { padding-block: 64px; text-align: center; }
-.clients img { margin: 28px auto 0; width: min(980px, 100%); filter: invert(1) brightness(.92); mix-blend-mode: screen; opacity: .85; }
+/* Clients: film strips */
+.clients { overflow: hidden; }
+.clients .head { margin-bottom: 56px; }
+.reels-wrap { display: grid; gap: 34px; padding: 10px 0 20px; }
+.strip { --h: clamp(54px, 7vw, 84px); --sprocket: 14px; position: relative; width: 112%; margin-left: -6%; padding: calc(var(--sprocket) + 10px) 0; background:
+    radial-gradient(circle at 50% 50%, var(--night) 0 3.2px, transparent 3.8px) 0 6px / 22px var(--sprocket) repeat-x,
+    radial-gradient(circle at 50% 50%, var(--night) 0 3.2px, transparent 3.8px) 0 calc(100% - 6px) / 22px var(--sprocket) repeat-x,
+    #1B2550;
+  border-block: 1px solid rgba(91,227,255,.25); box-shadow: 0 20px 50px rgba(0,0,0,.35); }
+.strip.s1 { transform: rotate(-2deg); }
+.strip.s2 { transform: rotate(1.2deg); background-color: #141C40; }
+.strip.s3 { transform: rotate(-1deg); }
+.track { display: flex; width: max-content; animation: roll 70s linear infinite; }
+.strip.s2 .track { animation-direction: reverse; animation-duration: 90s; }
+.strip.s3 .track { animation-duration: 80s; }
+.strip:hover .track { animation-play-state: paused; }
+.logo-row { flex: none; height: var(--h); width: calc(var(--h) * 2560 / var(--rh)); margin-right: calc(var(--h) * .9); background: url("https://img1.wsimg.com/isteam/ip/65251c89-1cc6-4ef1-aec1-d33348c2cfa7/CLIENTS-LOGOS.png/:/rs=w:2560") no-repeat; background-size: 100% auto; background-position: 0 calc(var(--h) * var(--y0) / var(--rh) * -1); filter: invert(1) grayscale(1) brightness(1.1); mix-blend-mode: screen; opacity: .9; }
+@keyframes roll { to { transform: translateX(-50%); } }
 
 /* Work */
 .job { display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(32px, 5vw, 72px); align-items: center; padding: clamp(40px, 6vw, 72px) 0; border-top: 1px solid var(--line); }
@@ -229,4 +244,6 @@ figcaption p { color: var(--dim); margin: 0; }
   html { scroll-behavior: auto; }
   .vf .rec b { animation: none; }
   .btn, .tile { transition: none; }
+  .track { animation: none; flex-wrap: wrap; width: auto; }
+  .strip { width: 100%; margin: 0; transform: none !important; }
 }
