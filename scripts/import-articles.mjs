@@ -44,17 +44,17 @@ const shell = (title, desc, body, depth) => `<!DOCTYPE html>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${esc(title)} · Georges Tarabay</title>
   <meta name="description" content="${esc(desc)}">
-  <meta name="theme-color" content="#080C1C">
+  <meta name="theme-color" content="#F4F9F8">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="${depth}style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="${depth}style.css?v=11">
   <link rel="stylesheet" href="${depth}writing/writing.css">
 </head>
 <body class="reading">
 <div class="atmos" aria-hidden="true"><i class="o1"></i><i class="o2"></i><i class="o3"></i></div>
 <header class="nav">
-  <a class="wordmark" href="${depth}">Georges Tarabay</a>
+  <a class="wordmark" href="${depth}"><i class="slot" aria-hidden="true"></i><span><b>Georges Tarabay</b><small>Media Synergist</small></span></a>
   <nav class="menu menu-simple" aria-label="Main">
     <a href="${depth}writing/">All writing</a>
     <a href="${depth}#contact" class="menu-cta">Hire me</a>
@@ -79,7 +79,11 @@ posts.sort((a, b) => (a.date < b.date ? 1 : -1));
 
 const toTitle = t => {
   const s = decode(t.replace(/<[^>]+>/g, '')).trim();
-  return s === s.toUpperCase() ? s.charAt(0) + s.slice(1).toLowerCase() : s;
+  if (s !== s.toUpperCase()) return s;
+  // All-caps titles become sentence case, keeping names and brands capitalised
+  const KEEP = { george: 'George', tiktok: 'TikTok', pete: 'Pete', corona: 'Corona' };
+  const low = s.charAt(0) + s.slice(1).toLowerCase();
+  return low.replace(/\b[a-z]+\b/g, w => KEEP[w] || w);
 };
 
 await mkdir('public/writing', { recursive: true });

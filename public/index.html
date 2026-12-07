@@ -10,30 +10,24 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.georgestarabay.com/">
   <meta property="og:image" content="https://img1.wsimg.com/isteam/ip/65251c89-1cc6-4ef1-aec1-d33348c2cfa7/ABD_2457.jpg/:/rs=w:1200">
-  <meta name="theme-color" content="#080C1C">
+  <meta name="theme-color" content="#F4F9F8">
+  <link rel="icon" href="assets/brand/mark.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=10">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=11">
 </head>
-<body>
+<body class="home">
 <!-- Images still load from the old GoDaddy host. Copy them into /public/assets
      and update these paths before cancelling the GoDaddy website plan. -->
 
 <a class="skip" href="#main">Skip to content</a>
 
 <div class="atmos" aria-hidden="true"><i class="o1"></i><i class="o2"></i><i class="o3"></i></div>
-<div class="vf" aria-hidden="true">
-  <span class="c tl"></span><span class="c tr"></span><span class="c bl"></span><span class="c br"></span>
-  <span class="rec"><b></b>REC</span>
-  <span class="tc" id="timecode">00:00:00:00</span>
-  <span class="focus"></span>
-  <span class="meta-l" id="scene">Scene 1 · Opening</span>
-  <span class="meta-r">4K · 24p</span>
-</div>
+<div class="ring" id="ring" aria-hidden="true"><svg viewBox="0 0 485 472" aria-hidden="true"><path class="p1" fill="currentColor" d="M217 0L255 0L273 2L297 7L326 17L290 107L288 111L285 111L266 104L236 101L236 67L227 67L203 70L168 81L147 92L123 110L117 117L140 139L140 142L129 153L116 173L106 198L102 216L102 256L111 288L81 300L81 304L98 334L116 355L139 332L142 332L153 343L171 355L189 363L216 370L236 371L236 337L254 336L275 330L300 390L327 453L324 456L279 469L256 472L236 472L236 439L200 436L172 429L161 424L158 424L157 426L147 453L143 454L124 445L97 428L79 412L77 412L54 388L37 365L21 336L5 289L0 256L0 236L33 236L36 200L48 158L21 148L18 146L18 143L27 124L44 97L54 86L54 84L61 78L61 76L76 61L78 61L84 54L86 54L97 44L117 31L143 18L168 9L193 3Z"/><path class="p2" fill="currentColor" d="M426 45L431 48L431 50L441 59L441 61L456 78L473 105L485 130L485 133L455 145L467 183L472 216L472 256L464 301L454 329L441 355L422 383L404 403L402 403L332 333L332 330L339 324L351 307L363 283L370 256L371 225L366 198L361 185L329 197L321 180L308 166L308 163L378 93L380 93L389 102L389 104L403 120L413 136L423 158L453 146L454 144L452 139L437 111L420 87L403 70L403 68Z"/><path class="p3" fill="currentColor" d="M421 159L392 171L402 202L405 226L403 264L393 301L405 305L419 312L424 312L433 285L438 256L438 216L435 196L425 162Z"/></svg></div>
 
 <header class="nav">
-  <a class="wordmark" href="#top">Georges Tarabay</a>
+  <a class="wordmark" href="#top"><i class="slot" id="slot" aria-hidden="true"></i><span><b>Georges Tarabay</b><small>Media Synergist</small></span></a>
   <input type="checkbox" id="menu-toggle" class="menu-toggle">
   <label for="menu-toggle" class="menu-button"><span class="sr">Menu</span><i></i><i></i></label>
   <nav class="menu" aria-label="Main">
@@ -48,9 +42,8 @@
 
 <main id="main">
 
-  <!-- HERO: the page opens inside a camera viewfinder -->
-  <section class="hero" id="top" data-scene="Opening">
-    <div class="hero-bg" aria-hidden="true"></div>
+  <!-- HERO: his ring mark wraps his portrait, then flies up into the nav -->
+  <section class="hero" id="top">
     <div class="hero-copy">
       <h1>A creative hitman.</h1>
       <p class="lede">Campaigns and films that move people, events that hold the room, and the tech that makes it work. Mission accepted.</p>
@@ -59,13 +52,18 @@
         <a class="btn ghost" href="#contact">Start a project</a>
       </div>
     </div>
+    <div class="hero-stage">
+      <div class="disc"><img src="https://img1.wsimg.com/isteam/ip/65251c89-1cc6-4ef1-aec1-d33348c2cfa7/ABD_2457.jpg/:/rs=w:1200" alt="Georges Tarabay"></div>
+      <div class="anchor" id="anchor"></div>
+      <div class="mark-static"><svg viewBox="0 0 485 472" aria-hidden="true"><path class="p1" fill="currentColor" d="M217 0L255 0L273 2L297 7L326 17L290 107L288 111L285 111L266 104L236 101L236 67L227 67L203 70L168 81L147 92L123 110L117 117L140 139L140 142L129 153L116 173L106 198L102 216L102 256L111 288L81 300L81 304L98 334L116 355L139 332L142 332L153 343L171 355L189 363L216 370L236 371L236 337L254 336L275 330L300 390L327 453L324 456L279 469L256 472L236 472L236 439L200 436L172 429L161 424L158 424L157 426L147 453L143 454L124 445L97 428L79 412L77 412L54 388L37 365L21 336L5 289L0 256L0 236L33 236L36 200L48 158L21 148L18 146L18 143L27 124L44 97L54 86L54 84L61 78L61 76L76 61L78 61L84 54L86 54L97 44L117 31L143 18L168 9L193 3Z"/><path class="p2" fill="currentColor" d="M426 45L431 48L431 50L441 59L441 61L456 78L473 105L485 130L485 133L455 145L467 183L472 216L472 256L464 301L454 329L441 355L422 383L404 403L402 403L332 333L332 330L339 324L351 307L363 283L370 256L371 225L366 198L361 185L329 197L321 180L308 166L308 163L378 93L380 93L389 102L389 104L403 120L413 136L423 158L453 146L454 144L452 139L437 111L420 87L403 70L403 68Z"/><path class="p3" fill="currentColor" d="M421 159L392 171L402 202L405 226L403 264L393 301L405 305L419 312L424 312L433 285L438 256L438 216L435 196L425 162Z"/></svg></div>
+    </div>
   </section>
 
   <!-- THREE WAYS TO WORK TOGETHER -->
-  <section class="band intro" data-scene="What I do">
+  <section class="band intro">
     <div class="wrap">
       <p data-focus class="big">Part science nerd, part technical geek, all curious creative. Bring me in to:</p>
-      <ul data-focus class="tracks">
+      <ul data-focus data-v class="tracks">
         <li>
           <a href="#work">
             <h3>Create</h3>
@@ -83,20 +81,20 @@
   </section>
 
   <!-- SHOWREEL -->
-  <section class="band dark" id="reel" data-scene="Showreel">
+  <section class="band dark" id="reel">
     <div class="wrap">
-      <div data-focus class="head">
+      <div data-focus data-v class="head">
         <h2>Showreel</h2>
         <p>A cut of my recent work.</p>
       </div>
-      <div data-focus class="screen"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/nTPQb24dt1s" title="Georges Tarabay showreel" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div>
+      <div data-focus data-v class="screen grow"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/nTPQb24dt1s" title="Georges Tarabay showreel" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div>
     </div>
   </section>
 
   <!-- WORK -->
-  <section class="band" id="work" data-scene="Selected work">
+  <section class="band" id="work">
     <div class="wrap">
-      <div data-focus class="head">
+      <div data-focus data-v class="head">
         <h2>Selected work</h2>
         <p>Campaigns, launches and live shows across the Gulf.</p>
       </div>
@@ -107,7 +105,7 @@
           <p class="when">February 2022, for Chery Alghanim</p>
           <h3>TIGGO 8 MAX: a launch built on candid moments</h3>
           <p>Chery wanted its new flagship launched in a fun, unexpected way. The concept leaned on candid, unpaid appearances: a big risk that paid off.</p>
-          <div class="result"><strong>213</strong><span>cars sold out in <strong>47</strong> days after release, with this campaign, a solid media plan and a follow-up UGC push.</span></div>
+          <div class="result" data-v><strong>213</strong><span>cars sold out in <strong>47</strong> days after release, with this campaign, a solid media plan and a follow-up UGC push.</span></div>
         </div>
       </article>
 
@@ -151,7 +149,7 @@
   </section>
 
   <!-- ENGINEERING -->
-  <section class="band" id="build" data-scene="Engineering">
+  <section class="band" id="build">
     <div class="wrap build">
       <div>
         <h2>Engineer first</h2>
@@ -170,9 +168,9 @@
   </section>
 
   <!-- CLIENTS: logos run past like 35mm film strips, grouped by category -->
-  <section class="band clients" data-scene="In the frame" aria-labelledby="clients-title">
+  <section class="band clients" aria-labelledby="clients-title">
     <div class="wrap">
-      <div data-focus class="head">
+      <div data-focus data-v class="head">
         <h2 id="clients-title">In the frame</h2>
         <p>Brands and institutions I've made work for.</p>
       </div>
@@ -181,19 +179,19 @@
   </section>
 
   <!-- STAGE -->
-  <section class="band dark" id="stage" data-scene="Hosting">
+  <section class="band dark" id="stage">
     <div class="wrap">
-      <div data-focus class="head">
+      <div data-focus data-v class="head">
         <h2>Hosting</h2>
         <p>On the mic, on stage and on the page.</p>
       </div>
       <div class="stage">
-        <article data-focus class="event">
+        <article data-focus data-v class="event">
           <p class="when">Master of ceremonies</p>
           <h3>Kuwait Arm Wrestling Championship</h3>
           <p>Emceed the championship alongside world champion Michael "Monster" Todd.</p>
         </article>
-        <article data-focus class="event">
+        <article data-focus data-v class="event">
           <p class="when">Host</p>
           <h3>414 Skyfall, Kuwait</h3>
           <p>Hosted the event featuring Australian BASE jumper Chris "Douggs" McDougall and freestyle football world champion Andrew Henderson.</p>
@@ -211,7 +209,7 @@
   </section>
 
   <!-- ABOUT -->
-  <section class="band dark" id="about" data-scene="About">
+  <section class="band dark" id="about">
     <div class="wrap about">
       <div>
         <h2>About</h2>
@@ -226,7 +224,8 @@
   </section>
 
   <!-- CONTACT -->
-  <section class="band contact" id="contact" data-scene="Contact">
+  <section class="band contact" id="contact">
+    <div class="panel" data-v>
     <div class="wrap contact-grid">
       <div>
         <h2>Got a target?</h2>
@@ -273,6 +272,7 @@
         <button class="btn" type="submit">Send brief</button>
       </form>
     </div>
+    </div>
   </section>
 
 </main>
@@ -289,18 +289,7 @@
 <script>
 {
   document.getElementById('year').textContent = new Date().getFullYear();
-  const tc = document.getElementById('timecode');
   const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (tc && !still) {
-    const t0 = performance.now();
-    const pad = n => String(n).padStart(2, '0');
-    const tick = () => {
-      const s = (performance.now() - t0) / 1000;
-      tc.textContent = `${pad(Math.floor(s / 3600))}:${pad(Math.floor(s / 60) % 60)}:${pad(Math.floor(s) % 60)}:${pad(Math.floor((s % 1) * 24))}`;
-      requestAnimationFrame(tick);
-    };
-    requestAnimationFrame(tick);
-  }
 
   // Client logos. Sheet logos are cut from one image: [x0, x1, y0, y1] in its 2560px-wide pixels.
   const SHEET = 'https://img1.wsimg.com/isteam/ip/65251c89-1cc6-4ef1-aec1-d33348c2cfa7/CLIENTS-LOGOS.png/:/rs=w:2560';
@@ -335,7 +324,7 @@
     reels.innerHTML = GROUPS.map(([label, names], i) => {
       let set = names.map(tile).join('');
       const reps = names.length < 8 ? 4 : 2;
-      return `<div class="strip s${i + 1}">
+      return `<div class="strip s${i + 1}" data-v>
         <p class="slate">${label.replace(/&/g, '&amp;')}</p>
         <p class="sr">${label.replace(/&/g, '&amp;')}: ${names.filter(n => n[0] !== '_').join(', ').replace(/&/g, '&amp;')}.</p>
         <div class="track" aria-hidden="true">${set.repeat(reps)}</div>
@@ -344,30 +333,56 @@
   }
 
 
-  // One continuous page: scroll progress drives the atmosphere and hero; sections rack into focus.
+  // One continuous page. Scroll drives three things:
+  //  1. --p (whole page) and --hp (hero) for the background field and hero fade.
+  //  2. The ring: it starts around the portrait, then spins and shrinks into the nav.
+  //  3. --v / --d on each [data-v] element: how close it is to the middle of the screen,
+  //     so things grow as they arrive and ease back as they leave.
   const root = document.documentElement;
   const hero = document.querySelector('.hero');
+  const ring = document.getElementById('ring');
+  const anchor = document.getElementById('anchor');
+  const slot = document.getElementById('slot');
   if (!still) {
     root.classList.add('motion');
+    const els = [...document.querySelectorAll('[data-v]')];
+    const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
     let ticking = false;
     const update = () => {
-      const max = Math.max(1, root.scrollHeight - innerHeight);
+      const vh = innerHeight;
+      const max = Math.max(1, root.scrollHeight - vh);
+      const hp = Math.min(1, scrollY / ((hero ? hero.offsetHeight : vh) * .75));
       root.style.setProperty('--p', (scrollY / max).toFixed(4));
-      root.style.setProperty('--hp', Math.min(1, scrollY / (hero ? hero.offsetHeight : innerHeight)).toFixed(4));
+      root.style.setProperty('--hp', hp.toFixed(4));
+      // ring: interpolate between the hero anchor and the nav slot
+      const a = anchor.getBoundingClientRect(), b = slot.getBoundingClientRect();
+      // rise first, then slide left, so it arcs up and away from the headline
+      const c = t => Math.max(0, Math.min(1, t));
+      const ex = ease(c((hp - .3) / .7)), ey = ease(c(hp / .75)), es = ease(hp);
+      const x = a.left + (b.left - a.left) * ex, y = a.top + (b.top - a.top) * ey;
+      const w = a.width + (b.width - a.width) * es;
+      ring.style.transform = `translate(${x}px, ${y}px) scale(${w / 100})`;
+      // the whole mark turns with scroll; its pieces splay apart mid-flight and lock back together on landing
+      ring.style.setProperty('--turn', (scrollY * .15).toFixed(2));
+      ring.style.setProperty('--split', Math.sin(hp * Math.PI).toFixed(3));
+      ring.classList.toggle('docked', hp >= 1);
+      for (const el of els) {
+        const r = el.getBoundingClientRect();
+        if (r.bottom < -200 || r.top > vh + 200) continue;
+        const d = Math.max(-1, Math.min(1, (r.top + r.height / 2 - vh / 2) / (vh / 2 + r.height / 2)));
+        el.style.setProperty('--d', d.toFixed(3));
+        el.style.setProperty('--v', (1 - Math.abs(d)).toFixed(3));
+      }
       ticking = false;
     };
-    addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
-    addEventListener('resize', update);
+    const queue = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
+    addEventListener('scroll', queue, { passive: true });
+    addEventListener('resize', queue);
+    // strips are injected above, so collect again after they exist
     update();
-    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -12% 0px', threshold: 0.08 });
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -10% 0px', threshold: 0.06 });
     document.querySelectorAll('[data-focus]').forEach(el => io.observe(el));
   }
-  const scene = document.getElementById('scene');
-  const scenes = [...document.querySelectorAll('[data-scene]')];
-  const so = new IntersectionObserver(es => es.forEach(e => {
-    if (e.isIntersecting) scene.textContent = `Scene ${scenes.indexOf(e.target) + 1} · ${e.target.dataset.scene}`;
-  }), { rootMargin: '-45% 0px -45% 0px' });
-  scenes.forEach(el => so.observe(el));
 
 
   // Click-to-watch videos open in a lightbox
