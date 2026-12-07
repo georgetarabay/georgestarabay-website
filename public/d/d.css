@@ -306,3 +306,4 @@ h2 { font: 560 clamp(2rem, 4.4vw, 3.3rem)/1.02 var(--serif); letter-spacing: -.0
 .prop.lamp { top: -64px; }
 .extras .head p { padding-right: 130px; }
 @media (max-width: 860px) { .book::after { right: 22px; width: 10px; } .hero .sheet { padding-right: 44px; } .extras .head p { padding-right: 0; } }
+.card.feature { align-self: center; }
