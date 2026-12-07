@@ -104,7 +104,7 @@ figcaption p { color: var(--dim); margin: 0; }
 
 /* Clients */
 .clients { padding-block: 64px; text-align: center; }
-.clients img { margin: 28px auto 0; width: min(980px, 100%); background: #fff; border-radius: var(--r); padding: 20px; }
+.clients img { margin: 28px auto 0; width: min(980px, 100%); filter: invert(1) brightness(.92); mix-blend-mode: screen; opacity: .85; }
 
 /* Work */
 .job { display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(32px, 5vw, 72px); align-items: center; padding: clamp(40px, 6vw, 72px) 0; border-top: 1px solid var(--line); }
