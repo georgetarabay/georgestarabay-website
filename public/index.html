@@ -14,13 +14,23 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 <!-- Images still load from the old GoDaddy host. Copy them into /public/assets
      and update these paths before cancelling the GoDaddy website plan. -->
 
 <a class="skip" href="#main">Skip to content</a>
+
+<div class="atmos" aria-hidden="true"><i class="o1"></i><i class="o2"></i><i class="o3"></i></div>
+<div class="vf" aria-hidden="true">
+  <span class="c tl"></span><span class="c tr"></span><span class="c bl"></span><span class="c br"></span>
+  <span class="rec"><b></b>REC</span>
+  <span class="tc" id="timecode">00:00:00:00</span>
+  <span class="focus"></span>
+  <span class="meta-l" id="scene">Scene 1 · Opening</span>
+  <span class="meta-r">4K · 24p</span>
+</div>
 
 <header class="nav">
   <a class="wordmark" href="#top">Georges Tarabay</a>
@@ -38,16 +48,8 @@
 <main id="main">
 
   <!-- HERO: the page opens inside a camera viewfinder -->
-  <section class="hero" id="top">
+  <section class="hero" id="top" data-scene="Opening">
     <div class="hero-bg" aria-hidden="true"></div>
-    <div class="vf" aria-hidden="true">
-      <span class="c tl"></span><span class="c tr"></span><span class="c bl"></span><span class="c br"></span>
-      <span class="rec"><b></b>REC</span>
-      <span class="tc" id="timecode">00:00:00:00</span>
-      <span class="focus"></span>
-      <span class="meta-l">ISO 800 · f/1.4 · 1/50</span>
-      <span class="meta-r">4K · 24p</span>
-    </div>
     <div class="hero-copy">
       <h1>A creative hitman.</h1>
       <p class="lede">Campaigns that move people, events that hold a room, and the tech that makes it work. Mission accepted.</p>
@@ -59,10 +61,10 @@
   </section>
 
   <!-- THREE WAYS TO WORK TOGETHER -->
-  <section class="band intro">
+  <section class="band intro" data-scene="What I do">
     <div class="wrap">
-      <p class="big">Part science nerd, part technical geek, all curious creative. Bring me in to:</p>
-      <ul class="tracks">
+      <p data-focus class="big">Part science nerd, part technical geek, all curious creative. Bring me in to:</p>
+      <ul data-focus class="tracks">
         <li>
           <a href="#work">
             <h3>Create</h3>
@@ -80,25 +82,25 @@
   </section>
 
   <!-- SHOWREEL -->
-  <section class="band dark" id="reel">
+  <section class="band dark" id="reel" data-scene="Showreel">
     <div class="wrap">
-      <div class="head">
+      <div data-focus class="head">
         <h2>Showreel</h2>
         <p>A cut of my recent work.</p>
       </div>
-      <div class="screen"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/nTPQb24dt1s" title="Georges Tarabay showreel" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div>
+      <div data-focus class="screen"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/nTPQb24dt1s" title="Georges Tarabay showreel" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div>
     </div>
   </section>
 
   <!-- WORK -->
-  <section class="band" id="work">
+  <section class="band" id="work" data-scene="Selected work">
     <div class="wrap">
-      <div class="head">
+      <div data-focus class="head">
         <h2>Selected work</h2>
         <p>Campaigns, launches and live shows across the Gulf.</p>
       </div>
 
-      <article class="job">
+      <article data-focus class="job">
         <div class="job-media screen"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/wpnS_sRF1Gs" title="EXEED teasers" loading="lazy" allowfullscreen></iframe></div></div>
         <div class="job-text">
           <p class="when">June 2022, for Alghanim Industries</p>
@@ -107,7 +109,7 @@
         </div>
       </article>
 
-      <article class="job flip">
+      <article data-focus class="job flip">
         <div class="job-media screen"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/VqZSnQjVedg" title="CHERY TIGGO 8 MAX campaign" loading="lazy" allowfullscreen></iframe></div></div>
         <div class="job-text">
           <p class="when">February 2022, for Chery Alghanim</p>
@@ -117,7 +119,7 @@
         </div>
       </article>
 
-      <article class="job">
+      <article data-focus class="job">
         <div class="job-media screen"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/kuVxazPrEGs" title="Kuwait TV coverage of the Kuwait Pavilion opening ceremony" loading="lazy" allowfullscreen></iframe></div></div>
         <div class="job-text">
           <p class="when">2021, Expo 2020 Dubai</p>
@@ -126,7 +128,7 @@
         </div>
       </article>
 
-      <details class="more">
+      <details data-focus class="more">
         <summary>More clips</summary>
         <div class="clips">
           <figure>
@@ -147,9 +149,9 @@
   </section>
 
   <!-- CLIENTS: logos run past like 35mm film strips, grouped by category -->
-  <section class="band clients" aria-labelledby="clients-title">
+  <section class="band clients" data-scene="In the frame" aria-labelledby="clients-title">
     <div class="wrap">
-      <div class="head">
+      <div data-focus class="head">
         <h2 id="clients-title">In the frame</h2>
         <p>Brands and institutions I've made work for.</p>
       </div>
@@ -158,24 +160,24 @@
   </section>
 
   <!-- STAGE -->
-  <section class="band dark" id="stage">
+  <section class="band dark" id="stage" data-scene="Hosting">
     <div class="wrap">
-      <div class="head">
+      <div data-focus class="head">
         <h2>Hosting</h2>
         <p>On the mic, on stage and on the page.</p>
       </div>
       <div class="stage">
-        <article class="event">
+        <article data-focus class="event">
           <p class="when">Master of ceremonies</p>
           <h3>Kuwait Arm Wrestling Championship</h3>
           <p>Emceed the championship alongside world champion Michael "Monster" Todd.</p>
         </article>
-        <article class="event">
+        <article data-focus class="event">
           <p class="when">Host</p>
           <h3>414 Skyfall, Kuwait</h3>
           <p>Hosted the event featuring Australian BASE jumper Chris "Douggs" McDougall and freestyle football world champion Andrew Henderson.</p>
         </article>
-        <ul class="roles">
+        <ul data-focus class="roles">
           <li><strong>Radio host</strong> Morning show on 99.7 RKFM, Kuwait's only English station, and my own show "International" on 88.8 Kuwait Pulse.</li>
           <li><strong>Stand-up comedian</strong> Comedy Central special, live shows and improv.</li>
           <li><strong>Corporate MC and webinar host</strong> Brand events and live product showcases with gear brands worldwide.</li>
@@ -188,7 +190,7 @@
   </section>
 
   <!-- ENGINEERING -->
-  <section class="band" id="build">
+  <section class="band" id="build" data-scene="Engineering">
     <div class="wrap build">
       <div>
         <h2>Engineer first</h2>
@@ -207,13 +209,13 @@
   </section>
 
   <!-- ABOUT -->
-  <section class="band dark" id="about">
+  <section class="band dark" id="about" data-scene="About">
     <div class="wrap about">
       <div>
         <h2>About</h2>
         <p class="lede">Curious, a perfectionist and annoyingly obsessive. I keep adding to the list.</p>
       </div>
-      <dl class="facts">
+      <dl data-focus class="facts">
         <div><dt>Education</dt><dd>Master's in civil engineering, USJ-ESIB, Lebanon. American Film Showcase scholarships in script writing (2016), documentary production (2017) and sitcom writing (2019).</dd></div>
         <div><dt>Languages</dt><dd>Arabic, French, English, Spanish, Russian and Mandarin. I also know the difference between "you're" and "your".</dd></div>
         <div><dt>Training</dt><dd>Corporate and private workshops on film, content, sales and brand ambassadorship. <a href="https://www.youtube.com/watch?v=yvJHe4hjSHE" target="_blank" rel="noopener">Watch my Content Mastery workshop</a>.</dd></div>
@@ -222,7 +224,7 @@
   </section>
 
   <!-- CONTACT -->
-  <section class="band contact" id="contact">
+  <section class="band contact" id="contact" data-scene="Contact">
     <div class="wrap contact-grid">
       <div>
         <h2>Got a target?</h2>
@@ -241,7 +243,7 @@
 
       <!-- Contact form via Web3Forms (free, 250 messages a month).
            Replace ACCESS_KEY with the key from web3forms.com. -->
-      <form class="form" action="https://api.web3forms.com/submit" method="POST">
+      <form data-focus class="form" action="https://api.web3forms.com/submit" method="POST">
         <input type="hidden" name="access_key" value="ACCESS_KEY">
         <input type="hidden" name="subject" value="New inquiry from georgestarabay.com">
         <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -333,6 +335,32 @@
       </div>`;
     }).join('');
   }
+
+
+  // One continuous page: scroll progress drives the atmosphere and hero; sections rack into focus.
+  const root = document.documentElement;
+  const hero = document.querySelector('.hero');
+  if (!still) {
+    root.classList.add('motion');
+    let ticking = false;
+    const update = () => {
+      const max = Math.max(1, root.scrollHeight - innerHeight);
+      root.style.setProperty('--p', (scrollY / max).toFixed(4));
+      root.style.setProperty('--hp', Math.min(1, scrollY / (hero ? hero.offsetHeight : innerHeight)).toFixed(4));
+      ticking = false;
+    };
+    addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+    addEventListener('resize', update);
+    update();
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -12% 0px', threshold: 0.08 });
+    document.querySelectorAll('[data-focus]').forEach(el => io.observe(el));
+  }
+  const scene = document.getElementById('scene');
+  const scenes = [...document.querySelectorAll('[data-scene]')];
+  const so = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) scene.textContent = `Scene ${scenes.indexOf(e.target) + 1} · ${e.target.dataset.scene}`;
+  }), { rootMargin: '-45% 0px -45% 0px' });
+  scenes.forEach(el => so.observe(el));
 
   document.querySelectorAll('.menu a').forEach(a => a.addEventListener('click', () => { document.getElementById('menu-toggle').checked = false; }));
 }
