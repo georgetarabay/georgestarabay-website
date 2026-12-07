@@ -6,39 +6,26 @@
   Type: Sora (geometric, close to the logo's wordmark) + Instrument Sans (body).
 */
 :root {
-  --paper: #F4F9F8;
-  --mist: #E2F0EE;
+  /* Crisp, on Pantone's 2026 colour Cloud Dancer: soft off-white, the logo's teal, coral accent */
+  --paper: #F0EEE9;
+  --mist: #E6E3DC;
   --card: #FFFFFF;
-  --ink: #0D2B2E;
-  --text: #0D2B2E;
-  --dim: #4D686B;
+  --ink: #0B2326;
+  --text: #0B2326;
+  --dim: #52686A;
   --teal: #09757A;
-  --deep-teal: #075A5E;
+  --deep-teal: #065459;
+  --accent: #FF6B4A;
   --cyan: var(--teal);
-  --line: rgba(9, 117, 122, .16);
-  --shadow: 0 24px 60px -28px rgba(7, 74, 78, .35);
+  --line: rgba(11, 35, 38, .11);
+  --shadow: 0 24px 60px -28px rgba(40, 45, 40, .32);
+  --g1: rgba(255,107,74,.16);
+  --g2: rgba(9,117,122,.13);
+  --g3: rgba(51,209,196,.14);
+  --nav-bg: rgba(240,238,233,.82);
   --display: "Sora", "Arial", sans-serif;
   --body: "Instrument Sans", system-ui, -apple-system, sans-serif;
   --r: 22px;
-  --accent: #33D1C4;
-  --g1: rgba(51,209,196,.30);
-  --g2: rgba(9,117,122,.16);
-  --g3: rgba(255,214,140,.22);
-  --nav-bg: rgba(244,249,248,.78);
-}
-/* Crisp: bright white, teal, coral accent */
-[data-theme="crisp"] {
-  --paper: #FFFFFF; --mist: #EDF4F4; --card: #FFFFFF; --ink: #0B2326; --text: #0B2326; --dim: #52686A;
-  --teal: #09757A; --deep-teal: #065459; --accent: #FF6B4A;
-  --g1: rgba(255,107,74,.16); --g2: rgba(9,117,122,.13); --g3: rgba(51,209,196,.16);
-  --line: rgba(11,35,38,.10); --nav-bg: rgba(255,255,255,.8);
-}
-/* Sand: warm cream, deep teal, sunset accent */
-[data-theme="sand"] {
-  --paper: #F7F1E8; --mist: #ECE2D2; --card: #FFFCF7; --ink: #1E2A2A; --text: #1E2A2A; --dim: #5D635D;
-  --teal: #0A6B70; --deep-teal: #084E52; --accent: #F2994A;
-  --g1: rgba(242,153,74,.26); --g2: rgba(10,107,112,.14); --g3: rgba(242,193,78,.24);
-  --line: rgba(30,42,42,.12); --nav-bg: rgba(247,241,232,.8); --shadow: 0 24px 60px -28px rgba(80,55,20,.35);
 }
 * { box-sizing: border-box; min-width: 0; }
 html { scroll-behavior: smooth; scroll-padding-top: 84px; background: var(--paper); }
@@ -60,7 +47,7 @@ p { margin: 0 0 1em; }
 .head p { color: var(--dim); max-width: 36ch; margin: 0; }
 .head h2 { transform: translateX(calc(var(--d, 0) * -70px)); }
 
-/* A soft, moving field behind the page: mint and aqua light drifting with scroll */
+/* A soft, moving field behind the page: coral, teal and aqua light drifting with scroll */
 .atmos { position: fixed; inset: 0; z-index: -1; overflow: hidden; background: var(--paper); pointer-events: none; transition: background .5s ease; }
 .atmos i { position: absolute; border-radius: 50%; filter: blur(70px); will-change: transform; }
 .atmos .o1 { width: 55vmax; height: 55vmax; left: -18vmax; top: calc(-12vmax + var(--p, 0) * 60vh); background: radial-gradient(circle, var(--g1), transparent 65%); transform: translateX(calc(var(--p, 0) * 55vw)); }
@@ -301,11 +288,4 @@ figcaption p { color: var(--dim); margin: 0; }
 .build, .about { position: relative; z-index: 0; }
 .about::before { right: auto; left: -6vw; background: var(--teal); }
 
-/* Palette switcher (preview only) */
-.palette { position: fixed; z-index: 30; left: 16px; bottom: 16px; display: flex; gap: 4px; align-items: center; padding: 5px; border-radius: 99px; background: var(--card); border: 1px solid var(--line); box-shadow: var(--shadow); font: 500 .82rem var(--body); }
-.palette span { padding: 0 8px 0 10px; color: var(--dim); }
-.palette button { display: flex; align-items: center; gap: 6px; border: 0; background: transparent; color: var(--ink); font: inherit; padding: 7px 12px; border-radius: 99px; cursor: pointer; }
-.palette button i { width: 12px; height: 12px; border-radius: 50%; box-shadow: inset 0 0 0 1px rgba(0,0,0,.12); }
-.palette button[aria-pressed="true"] { background: var(--teal); color: #fff; }
-@media (max-width: 600px) { .palette span { display: none; } .palette { left: 50%; transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .atmos .m { display: none; } }

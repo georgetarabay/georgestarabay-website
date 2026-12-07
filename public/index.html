@@ -10,17 +10,12 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.georgestarabay.com/">
   <meta property="og:image" content="https://img1.wsimg.com/isteam/ip/65251c89-1cc6-4ef1-aec1-d33348c2cfa7/ABD_2457.jpg/:/rs=w:1200">
-  <meta name="theme-color" content="#F4F9F8">
+  <meta name="theme-color" content="#F0EEE9">
   <link rel="icon" href="assets/brand/mark.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=13">
-  <script>
-    // Preview-only palette choice: ?theme=mint|crisp|sand, remembered on this device
-    (() => { const q = new URLSearchParams(location.search).get('theme'); const t = q || localStorage.getItem('theme') || 'mint';
-      document.documentElement.dataset.theme = t; if (q) localStorage.setItem('theme', q); })();
-  </script>
+  <link rel="stylesheet" href="style.css?v=14">
 </head>
 <body class="home">
 <!-- Images still load from the old GoDaddy host. Copy them into /public/assets
@@ -287,13 +282,6 @@
   <div class="screen"><div class="video" id="lightbox-video"></div></div>
 </dialog>
 
-<div class="palette" role="group" aria-label="Colour scheme preview">
-  <span>Palette</span>
-  <button type="button" data-t="mint"><i style="background:#33D1C4"></i>Mint</button>
-  <button type="button" data-t="crisp"><i style="background:#FF6B4A"></i>Crisp</button>
-  <button type="button" data-t="sand"><i style="background:#F2994A"></i>Sand</button>
-</div>
-
 <footer class="footer">
   <p>© <span id="year">2026</span> Georges Tarabay</p>
 </footer>
@@ -407,12 +395,6 @@
     document.querySelectorAll('[data-focus]').forEach(el => io.observe(el));
   }
 
-
-  // Palette switcher (preview only)
-  const pal = document.querySelectorAll('.palette button');
-  const markPal = () => pal.forEach(b => b.setAttribute('aria-pressed', b.dataset.t === root.dataset.theme));
-  pal.forEach(b => b.addEventListener('click', () => { root.dataset.theme = b.dataset.t; localStorage.setItem('theme', b.dataset.t); markPal(); }));
-  markPal();
 
   // Click-to-watch videos open in a lightbox
   const lb = document.getElementById('lightbox');
