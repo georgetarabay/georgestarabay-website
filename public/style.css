@@ -38,7 +38,7 @@ p { margin: 0 0 1em; }
 .head p { color: var(--dim); max-width: 36ch; margin: 0; }
 
 /* Nav */
-.nav { position: fixed; inset: 0 0 auto; z-index: 20; display: flex; align-items: center; justify-content: space-between; padding: 16px 5vw; background: linear-gradient(var(--night), rgba(8,12,28,0)); }
+.nav { position: fixed; inset: 0 0 auto; z-index: 20; display: flex; align-items: center; justify-content: space-between; padding: 16px 5vw; background: rgba(8,12,28,.72); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(91,227,255,.08); }
 .wordmark { font-family: var(--display); font-weight: 600; font-size: .95rem; text-decoration: none; letter-spacing: .01em; }
 .menu { display: flex; gap: 6px; align-items: center; padding: 6px; border: 1px solid var(--line); border-radius: 99px; background: rgba(15,21,48,.7); backdrop-filter: blur(12px); }
 .menu a { text-decoration: none; font-size: .92rem; font-weight: 500; padding: 8px 14px; border-radius: 99px; color: var(--dim); }
@@ -113,7 +113,8 @@ figcaption p { color: var(--dim); margin: 0; }
 .job h3 { font-size: clamp(1.3rem, 2.2vw, 1.75rem); margin-bottom: .7em; }
 .job-text p:not(.when) { color: #C3CAE0; }
 .result { display: flex; gap: 18px; align-items: center; margin-top: 1.4em; padding: 18px 22px; border-radius: var(--r); background: var(--panel); border: 1px solid var(--line); }
-.result > strong { font-family: var(--display); font-weight: 800; font-size: clamp(2.4rem, 5vw, 3.4rem); color: var(--cyan); line-height: 1; }
+
+.result > strong { flex: none; font-family: var(--display); font-weight: 800; font-size: clamp(2.4rem, 5vw, 3.4rem); color: var(--cyan); line-height: 1; }
 .result span { color: var(--dim); font-size: .97rem; }
 .result span strong { color: var(--text); }
 
