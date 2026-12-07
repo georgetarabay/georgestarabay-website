@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Sora:wght@600;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=21">
+  <link rel="stylesheet" href="style.css?v=22">
 </head>
 <body class="home">
 <!-- Images still load from the old GoDaddy host. Copy them into /public/assets
@@ -106,7 +106,7 @@
         <h2>Showreel</h2>
         <p>A cut of my recent work.</p>
       </div>
-      <div data-focus data-v class="screen grow"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/nTPQb24dt1s" title="Georges Tarabay showreel" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div>
+      <div data-focus data-v class="screen grow"><svg class="corner-bloom" aria-hidden="true"><use href="#blossom"/></svg><div class="video yt" data-id="nTPQb24dt1s" data-title="Georges Tarabay showreel"><button class="poster" type="button" aria-label="Play: Georges Tarabay showreel"><img src="https://i.ytimg.com/vi/nTPQb24dt1s/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/nTPQb24dt1s/hqdefault.jpg'" alt="" loading="lazy"><span class="playbtn" aria-hidden="true"></span></button></div></div>
     </div>
   </section>
 
@@ -120,7 +120,7 @@
       </div>
 
       <article data-focus class="job feature">
-        <div class="job-media screen"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/VqZSnQjVedg" title="CHERY TIGGO 8 MAX campaign" loading="lazy" allowfullscreen></iframe></div></div>
+        <div class="job-media screen"><svg class="corner-bloom small" aria-hidden="true"><use href="#blossom"/></svg><div class="video yt" data-id="VqZSnQjVedg" data-title="CHERY TIGGO 8 MAX campaign"><button class="poster" type="button" aria-label="Play: CHERY TIGGO 8 MAX campaign"><img src="https://i.ytimg.com/vi/VqZSnQjVedg/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/VqZSnQjVedg/hqdefault.jpg'" alt="" loading="lazy"><span class="playbtn" aria-hidden="true"></span></button></div></div>
         <div class="job-text">
           <p class="when">February 2022, for Chery Alghanim</p>
           <h3>TIGGO 8 MAX: a launch built on candid moments</h3>
@@ -152,11 +152,11 @@
         <summary>More clips</summary>
         <div class="clips">
           <figure>
-            <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Lni94xzIACk" title="It has to start interesting" loading="lazy" allowfullscreen></iframe></div>
+            <div class="video yt" data-id="Lni94xzIACk" data-title="It has to start interesting"><button class="poster" type="button" aria-label="Play: It has to start interesting"><img src="https://i.ytimg.com/vi/Lni94xzIACk/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/Lni94xzIACk/hqdefault.jpg'" alt="" loading="lazy"><span class="playbtn" aria-hidden="true"></span></button></div>
             <figcaption><h3>It has to start interesting</h3><p>A stunt that took planning, permits and a crew of nine.</p></figcaption>
           </figure>
           <figure>
-            <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/YdoGz5W31Gk" title="160 man hours and 13,000 pictures" loading="lazy" allowfullscreen></iframe></div>
+            <div class="video yt" data-id="YdoGz5W31Gk" data-title="160 man hours and 13,000 pictures"><button class="poster" type="button" aria-label="Play: 160 man hours and 13,000 pictures"><img src="https://i.ytimg.com/vi/YdoGz5W31Gk/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/YdoGz5W31Gk/hqdefault.jpg'" alt="" loading="lazy"><span class="playbtn" aria-hidden="true"></span></button></div>
             <figcaption><h3>160 hours, 13,000 photos</h3><p>A long question with a three-minute answer.</p></figcaption>
           </figure>
           <figure class="portrait">
@@ -450,6 +450,13 @@
     document.querySelectorAll('[data-focus]').forEach(el => io.observe(el));
   }
 
+
+  // Video posters: a graded thumbnail in the site's style; the real player loads on click
+  document.querySelectorAll('.yt .poster').forEach(btn => btn.addEventListener('click', () => {
+    const box = btn.parentElement;
+    box.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${box.dataset.id}?autoplay=1" title="${box.dataset.title}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+    box.classList.add('playing');
+  }));
 
   // Click-to-watch videos open in a lightbox
   const lb = document.getElementById('lightbox');
