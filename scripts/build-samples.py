@@ -17,7 +17,7 @@ for key, (name, ref, font) in SAMPLES.items():
     h = h.replace('<body class="home">', f'<body class="home sample sample-{key}">')
     h = re.sub(r'<title>[^<]*</title>', f'<title>Sample {key.upper()} · {name} · Georges Tarabay</title>', h)
     h = h.replace('<meta name="description"', '<meta name="robots" content="noindex">\n  <meta name="description"')
-    links = ''.join(f'<a href="../{k}/"{" aria-current=\"page\"" if k == key else ""}>{k.upper()}</a>' for k in [*SAMPLES, 'd'])
+    links = ''.join(f'<a href="../{k}/"{" aria-current=\"page\"" if k == key else ""}>{k.upper()}</a>' for k in [*SAMPLES, 'd', 'e'])
     switch = f'<nav class="sample-switch" aria-label="Design samples"><span>Sample {key.upper()}: {name}, inspired by {ref}</span>{links}<a href="../">Current</a></nav>\n'
     h = h.replace('<footer class="footer">', switch + '<footer class="footer">')
     out = root / key
