@@ -8,8 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="poster.css?v=1">
-  <script>document.documentElement.classList.toggle('motion', !matchMedia('(prefers-reduced-motion: reduce)').matches)</script>
+  <link rel="stylesheet" href="poster.css?v=2">
+  <script>document.documentElement.classList.add('motion')</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -180,7 +180,7 @@
 
 <script>
 (() => {
-  const motion = document.documentElement.classList.contains('motion');
+  const motion = true;
   document.querySelectorAll('.yt .poster').forEach(b => b.addEventListener('click', () => {
     const box = b.closest('.yt');
     box.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${box.dataset.id}?autoplay=1" title="Video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;

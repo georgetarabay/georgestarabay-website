@@ -188,10 +188,21 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
   .scroll-cue { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
+  /* Reduce Motion on: nothing slides or zooms, but things still fade in and stills still turn colour */
   html { scroll-behavior: auto; }
-  .motion .rise, .motion [data-focus] { clip-path: none; opacity: 1; translate: none; transition: none; }
+  .motion .rise { clip-path: none; translate: none; opacity: 0; transition: opacity .8s; }
+  .motion .rise.in { opacity: 1; }
+  .motion [data-focus] { translate: none; transition: opacity .8s; }
   .giant, .giant span + span, .portrait, .screen, .marquee { transform: none !important; }
-  .mono img { filter: none; }
+}
+/* Phones: give the scroll motion more travel so it reads on a small screen */
+@media (max-width: 860px) and (prefers-reduced-motion: no-preference) {
+  .giant { transform: translateX(calc(-4vw - var(--hp, 0) * 70vw)); }
+  .giant span + span { transform: translateX(calc(10vw + var(--hp, 0) * 110vw)); }
+  .portrait { transform: translateY(calc(var(--hp, 0) * 14vh)) scale(calc(1 + var(--hp, 0) * .12)); }
+  .marquee { transform: translateX(calc(var(--d, 0) * var(--dir, 1) * 45vw - 20vw)); }
+  .screen { transform: scale(calc(.84 + var(--v, 1) * .16)); }
+  .motion .rise { translate: 0 .5em; }
 }
 /* Portrait sits in front of the name: solid in the middle, fading out at its edges */
 .portrait { mix-blend-mode: normal; filter: grayscale(1) contrast(1.2) brightness(1.15);
