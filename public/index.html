@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="poster.css?v=2">
+  <link rel="stylesheet" href="poster.css?v=3">
   <script>document.documentElement.classList.add('motion')</script>
 </head>
 <body>
@@ -23,6 +23,7 @@
 
 <section class="hero" id="top">
   <div class="giant" aria-hidden="true"><span>Georges</span><span>Tarabay</span></div>
+  <div class="ribbon" aria-hidden="true"></div>
   <div class="portrait"><img src="https://img1.wsimg.com/isteam/ip/65251c89-1cc6-4ef1-aec1-d33348c2cfa7/GEORGE-MAIN-BG-OPT2.jpg/:/rs=w:1400" alt="Georges Tarabay"></div>
   <div class="hero-copy">
     <p class="kicker">Media Synergist</p>
@@ -208,6 +209,55 @@
   }), { threshold: .6 });
   document.querySelectorAll('[data-count]').forEach(el => cio.observe(el));
 
+
+  // Ribbon: a twisting strip of video stills that sweeps through the name (from George's reference clip)
+  (() => {
+    const box = document.querySelector('.ribbon'); if (!box) return;
+    const ids = ['VqZSnQjVedg', 'wpnS_sRF1Gs', 'nTPQb24dt1s', 'kuVxazPrEGs', 'Lni94xzIACk', 'YdoGz5W31Gk'];
+    const small = innerWidth < 700, N = small ? 20 : 30;
+    const tiles = Array.from({ length: N }, (_, i) => {
+      const t = document.createElement('i');
+      t.style.backgroundImage = `url(https://i.ytimg.com/vi/${ids[i % ids.length]}/mqdefault.jpg)`;
+      box.appendChild(t); return t;
+    });
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let off = 0, last = performance.now(), visible = true, W = 0, H = 0;
+    const size = () => { W = box.clientWidth; H = box.clientHeight; };
+    size(); addEventListener('resize', size);
+    new IntersectionObserver(([e]) => { visible = e.isIntersecting; if (visible) { last = performance.now(); requestAnimationFrame(draw); } }).observe(box);
+    function place(s, k) {
+      const hp = +getComputedStyle(document.documentElement).getPropertyValue('--hp') || 0;
+      const x = -0.2 * W + s * 1.4 * W;
+      const y = H * (0.6 - 0.38 * s) + H * (0.13 + hp * 0.08) * Math.sin(Math.PI * 2 * (s * 1.1 + off * 0.35)) - hp * H * 0.25;
+      return [x, y];
+    }
+    function draw(now) {
+      if (!visible) return;
+      const dt = Math.min(64, now - last); last = now;
+      if (!still) off += dt * 0.00006;
+      const tw = (1.4 * W) / N * 1.04;
+      tiles.forEach((t, i) => {
+        const s = ((i / N + off) % 1 + 1) % 1;
+        const [x, y] = place(s), [x2, y2] = place(Math.min(1, s + 0.01));
+        const ang = Math.atan2(y2 - y, x2 - x) * 180 / Math.PI;
+        const twist = 82 * Math.sin(Math.PI * 2 * (s * 1.5 + off * 0.9));
+        t.style.width = tw + 'px';
+        t.style.transform = `translate3d(${x - tw / 2}px, ${y}px, 0) rotate(${ang}deg) rotateX(${twist}deg)`;
+        t.style.setProperty('--shade', (0.55 - 0.55 * Math.cos(twist * Math.PI / 180)).toFixed(2));
+      });
+      if (!still) requestAnimationFrame(draw);
+    }
+    requestAnimationFrame(draw);
+    if (still) addEventListener('scroll', () => requestAnimationFrame(draw), { passive: true });
+  })();
+
+  // Work thumbnails fly in from scattered spots and settle
+  document.querySelectorAll('.rows .thumb, .feature .video').forEach((el, i) => {
+    const r = (a) => (Math.random() * 2 - 1) * a;
+    el.style.setProperty('--fx', `${(i % 2 ? 1 : -1) * (20 + Math.random() * 25)}vw`);
+    el.style.setProperty('--fy', `${r(18)}vh`);
+    el.style.setProperty('--fr', `${r(14)}deg`);
+  });
   const root = document.documentElement, vs = [...document.querySelectorAll('[data-v]')], hero = document.querySelector('.hero');
   let ticking = false;
   const frameFn = () => {
