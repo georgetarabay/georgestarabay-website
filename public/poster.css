@@ -196,3 +196,12 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
 /* Portrait sits in front of the name: solid in the middle, fading out at its edges */
 .portrait { mix-blend-mode: normal; filter: grayscale(1) contrast(1.2) brightness(1.15);
   -webkit-mask: radial-gradient(48% 56% at 50% 42%, #000 55%, transparent 100%); mask: radial-gradient(48% 56% at 50% 42%, #000 55%, transparent 100%); }
+
+/* More air in the poster type: wider letters, words and lines */
+.poster-h { letter-spacing: .03em; word-spacing: .14em; line-height: 1.02; }
+.poster-h .it { letter-spacing: 0; word-spacing: 0; }
+.tracks h3, .feature h3, .rows h3, .roles strong, .specs strong { letter-spacing: .045em; word-spacing: .12em; line-height: 1.08; }
+.marquee { letter-spacing: .04em; } .marquee span { padding: 0 .6em; }
+.brand { letter-spacing: .07em; }
+.giant { letter-spacing: .02em; }
+.stat strong { letter-spacing: .02em; }
